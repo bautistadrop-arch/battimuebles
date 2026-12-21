@@ -865,9 +865,21 @@
   "categoria": "Racks para TV",
   "subcategoria": "Racks TV",
   "medidas": null,
-  "precio": null,
+  "precio": 177100,
   "foto": "/fotos/lcd-arpillera-2-puertas-en-crudo.jpg",
-  "crudo": true
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,40m",
+    "precio": 177100,
+    "ficha": "Alto: 0,55m - Profundidad: 0,40m"
+   },
+   {
+    "medida": "1,60m",
+    "precio": 202400,
+    "ficha": "Alto: 0,55m - Profundidad: 0,40m"
+   }
+  ]
  },
  {
   "slug": "lcd-nordico-2-puertas-en-crudo",
@@ -3004,10 +3016,11 @@
   "nombre": "Biblioteca Bombé en crudo",
   "categoria": "Muebles de decoración",
   "subcategoria": "Bibliotecas",
-  "medidas": null,
-  "precio": null,
+  "medidas": "0,60m",
+  "precio": 172500,
   "foto": "/fotos/biblioteca-bombe-en-crudo.jpg",
-  "crudo": true
+  "crudo": true,
+  "ficha": "Alto: 1,70m - Profundidad: 0,30m"
  },
  {
   "slug": "silla-yute-2",
