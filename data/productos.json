@@ -887,9 +887,21 @@
   "categoria": "Racks para TV",
   "subcategoria": "Racks TV",
   "medidas": null,
-  "precio": null,
+  "precio": 207000,
   "foto": "/fotos/lcd-nordico-2-puertas-en-crudo.jpg",
-  "crudo": true
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,40m",
+    "precio": 207000,
+    "ficha": "Alto: 0,63m - Profundidad: 0,43m · Con guías metálicas"
+   },
+   {
+    "medida": "1,60m",
+    "precio": 218500,
+    "ficha": "Alto: 0,63m - Profundidad: 0,43m · Con guías metálicas"
+   }
+  ]
  },
  {
   "slug": "sillon-matera",
