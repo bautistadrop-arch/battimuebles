@@ -734,18 +734,18 @@
   "categoria": "Racks para TV",
   "subcategoria": "Racks TV",
   "medidas": null,
-  "precio": 94300,
+  "precio": 105800,
   "foto": "/fotos/rack-capsula-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "1,20m",
-    "precio": 94300,
+    "precio": 105800,
     "ficha": "Alto: 0,65m - Profundidad: 0,30m"
    },
    {
     "medida": "1,40m",
-    "precio": 110400,
+    "precio": 126500,
     "ficha": "Alto: 0,65m - Profundidad: 0,30m"
    }
   ]
@@ -767,7 +767,7 @@
    },
    {
     "medida": "1,60m",
-    "precio": 195500,
+    "precio": 197800,
     "ficha": "Alto: 0,55m - Profundidad: 0,41m | Puertas: 2"
    }
   ]
@@ -778,23 +778,23 @@
   "categoria": "Racks para TV",
   "subcategoria": "Racks TV",
   "medidas": null,
-  "precio": 177100,
+  "precio": 167900,
   "foto": "/fotos/rack-puertas-varilladas-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "1,20m",
-    "precio": 177100,
+    "precio": 167900,
     "ficha": "Alto: 0,70m - Profundidad: 0,40m | Puertas: 3"
    },
    {
     "medida": "1,40m",
-    "precio": 202400,
+    "precio": 181700,
     "ficha": "Alto: 0,70m - Profundidad: 0,40m | Puertas: 4"
    },
    {
     "medida": "1,60m",
-    "precio": 227700,
+    "precio": 211600,
     "ficha": "Alto: 0,70m - Profundidad: 0,40m | Puertas: 4"
    }
   ]
@@ -854,7 +854,7 @@
   "categoria": "Racks para TV",
   "subcategoria": "Racks TV",
   "medidas": "2,00m",
-  "precio": 347300,
+  "precio": 361100,
   "foto": "/fotos/rack-nordico-2-00m-en-crudo.jpg",
   "crudo": true,
   "ficha": "Alto: 0,50m - Profundidad: 0,35m | Cajones: 6"
@@ -1098,18 +1098,18 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas de arrime y LCD",
   "medidas": null,
-  "precio": 59800,
+  "precio": 69000,
   "foto": "/fotos/mesa-de-arrime-nordica-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "1,00m",
-    "precio": 59800,
+    "precio": 69000,
     "ficha": "Alto: 0,90m - Profundidad: 0,30m"
    },
    {
     "medida": "1,20m",
-    "precio": 66700,
+    "precio": 73600,
     "ficha": "Alto: 0,90m - Profundidad: 0,30m"
    }
   ]
@@ -1120,18 +1120,18 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas de arrime y LCD",
   "medidas": null,
-  "precio": 71300,
+  "precio": 78200,
   "foto": "/fotos/mesa-de-arrime-nordica-varillada-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "1,00m",
-    "precio": 71300,
+    "precio": 78200,
     "ficha": "Alto: 0,90m - Profundidad: 0,30m"
    },
    {
     "medida": "1,20m",
-    "precio": 80500,
+    "precio": 85100,
     "ficha": "Alto: 0,90m - Profundidad: 0,30m"
    }
   ]
@@ -1142,18 +1142,18 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas de arrime y LCD",
   "medidas": null,
-  "precio": 128800,
+  "precio": 121900,
   "foto": "/fotos/mesa-de-arrime-varillada-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "1,00m",
-    "precio": 128800,
+    "precio": 121900,
     "ficha": "Alto: 0,90m - Profundidad: 0,35m | Cajones: 2"
    },
    {
     "medida": "1,20m",
-    "precio": 138000,
+    "precio": 131100,
     "ficha": "Alto: 0,90m - Profundidad: 0,35m | Cajones: 2"
    }
   ]
@@ -1164,7 +1164,7 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas de arrime y LCD",
   "medidas": "0,90m",
-  "precio": 52900,
+  "precio": 62100,
   "foto": "/fotos/mesa-de-arrime-retro-en-crudo.jpg",
   "crudo": true
  },
@@ -1174,7 +1174,7 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas de arrime y LCD",
   "medidas": "1,00m",
-  "precio": 94300,
+  "precio": 98900,
   "foto": "/fotos/mesa-de-arrime-capsula-en-crudo.jpg",
   "crudo": true,
   "ficha": "Alto: 0,84m - Profundidad: 0,30m"
@@ -1185,18 +1185,18 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas",
   "medidas": null,
-  "precio": 402500,
+  "precio": 379500,
   "foto": "/fotos/mesa-gervasoni-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "1,00m",
-    "precio": 402500,
+    "precio": 379500,
     "ficha": "Alto: 0,80m"
    },
    {
     "medida": "1,20m",
-    "precio": 432400,
+    "precio": 404800,
     "ficha": "Alto: 0,80m"
    }
   ]
@@ -1207,18 +1207,18 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas",
   "medidas": null,
-  "precio": 335800,
+  "precio": 303600,
   "foto": "/fotos/mesa-redonda-3x3-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "1,00m",
-    "precio": 335800,
+    "precio": 303600,
     "ficha": "Alto: 0,80m"
    },
    {
     "medida": "1,20m",
-    "precio": 370300,
+    "precio": 328900,
     "ficha": "Alto: 0,80m"
    }
   ]
@@ -1229,18 +1229,18 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas",
   "medidas": null,
-  "precio": 363400,
+  "precio": 358800,
   "foto": "/fotos/mesa-vintage-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "1,00m",
-    "precio": 363400,
+    "precio": 358800,
     "ficha": "Alto: 0,80m"
    },
    {
     "medida": "1,20m",
-    "precio": 391000,
+    "precio": 379500,
     "ficha": "Alto: 0,80m"
    }
   ]
@@ -1262,17 +1262,17 @@
    },
    {
     "medida": "1,40m",
-    "precio": 273700,
+    "precio": 276000,
     "ficha": "Alto: 0,80m - Profundidad: 0,80m"
    },
    {
     "medida": "1,60m",
-    "precio": 308200,
+    "precio": 289800,
     "ficha": "Alto: 0,80m - Profundidad: 0,80m"
    },
    {
     "medida": "1,80m",
-    "precio": 340400,
+    "precio": 317400,
     "ficha": "Alto: 0,80m - Profundidad: 0,80m"
    }
   ]
@@ -1283,18 +1283,18 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas",
   "medidas": null,
-  "precio": 524400,
+  "precio": 506000,
   "foto": "/fotos/mesa-trampa-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "1,30m a 1,80m",
-    "precio": 524400,
+    "precio": 506000,
     "ficha": "Alto: 0,80m - Profundidad: 0,80m"
    },
    {
     "medida": "1,70m a 2,20m",
-    "precio": 673900,
+    "precio": 632500,
     "ficha": "Alto: 0,80m - Profundidad: 0,80m"
    }
   ]
@@ -1305,23 +1305,23 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas",
   "medidas": null,
-  "precio": 510600,
+  "precio": 496800,
   "foto": "/fotos/mesa-romana-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "1,80m",
-    "precio": 510600,
+    "precio": 496800,
     "ficha": "Alto: 0,80m - Profundidad: 0,90m"
    },
    {
     "medida": "2,00m",
-    "precio": 570400,
+    "precio": 552000,
     "ficha": "Alto: 0,80m - Profundidad: 1,00m"
    },
    {
     "medida": "2,20m",
-    "precio": 591100,
+    "precio": 570400,
     "ficha": "Alto: 0,80m - Profundidad: 1,00m"
    }
   ]
@@ -1370,7 +1370,7 @@
    },
    {
     "medida": "0,60m (0,49m Alto)",
-    "precio": 62100,
+    "precio": 64400,
     "ficha": "Alto: 0,49m - Profundidad: Redonda"
    }
   ]
@@ -1392,12 +1392,12 @@
    },
    {
     "medida": "0,50m",
-    "precio": 46000,
+    "precio": 48300,
     "ficha": null
    },
    {
     "medida": "0,60m",
-    "precio": 50600,
+    "precio": 52900,
     "ficha": null
    }
   ]
@@ -1408,7 +1408,7 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas ratonas",
   "medidas": "0,60m",
-  "precio": 64400,
+  "precio": 66700,
   "foto": "/fotos/mesa-ratona-capsula-en-crudo.jpg",
   "crudo": true
  },
@@ -1418,7 +1418,7 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas ratonas",
   "medidas": "1,00m",
-  "precio": 85100,
+  "precio": 89700,
   "foto": "/fotos/mesa-ratona-capsula-bombe-en-crudo.jpg",
   "crudo": true,
   "ficha": "Alto: 0,38m - Profundidad: 0,50m"
@@ -1713,12 +1713,12 @@
    },
    {
     "medida": "1,50m (Mediano)",
-    "precio": 193200,
+    "precio": 195500,
     "ficha": "Alto: 1,50m - Profundidad: 0,35m | Puertas: 2"
    },
    {
     "medida": "1,80m (Alto)",
-    "precio": 236900,
+    "precio": 234600,
     "ficha": "Alto: 1,80m - Profundidad: 0,35m | Puertas: 2"
    }
   ]
@@ -1729,23 +1729,23 @@
   "categoria": "Muebles de cocina",
   "subcategoria": "Cristaleros y vitrinas",
   "medidas": null,
-  "precio": 128800,
+  "precio": 131100,
   "foto": "/fotos/cristalero-varillado-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "0,90m (Bajo)",
-    "precio": 128800,
+    "precio": 131100,
     "ficha": "Alto: 0,90m - Profundidad: 0,35m | Puertas: 2"
    },
    {
     "medida": "1,50m (Mediano)",
-    "precio": 204700,
+    "precio": 207000,
     "ficha": "Alto: 1,50m - Profundidad: 0,35m | Puertas: 2"
    },
    {
     "medida": "1,80m (Alto)",
-    "precio": 236900,
+    "precio": 248400,
     "ficha": "Alto: 1,80m - Profundidad: 0,35m | Puertas: 2"
    }
   ]
@@ -1756,18 +1756,18 @@
   "categoria": "Muebles de cocina",
   "subcategoria": "Cristaleros y vitrinas",
   "medidas": null,
-  "precio": 138000,
+  "precio": 140300,
   "foto": "/fotos/cristalero-arpillera-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "Bajo",
-    "precio": 138000,
+    "precio": 140300,
     "ficha": null
    },
    {
     "medida": "Mediano",
-    "precio": 220800,
+    "precio": 218500,
     "ficha": null
    }
   ]
@@ -1778,23 +1778,23 @@
   "categoria": "Muebles de cocina",
   "subcategoria": "Cristaleros y vitrinas",
   "medidas": null,
-  "precio": 236900,
+  "precio": 239200,
   "foto": "/fotos/cristalero-provenzal-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "0,60m",
-    "precio": 236900,
+    "precio": 239200,
     "ficha": "Alto: 1,80m - Profundidad: 0,35m | Puertas: 2 | Cajones: 2"
    },
    {
     "medida": "0,80m",
-    "precio": 264500,
+    "precio": 266800,
     "ficha": "Alto: 1,80m - Profundidad: 0,35m | Puertas: 2 | Cajones: 2"
    },
    {
     "medida": "1,20m",
-    "precio": 358800,
+    "precio": 351900,
     "ficha": "Alto: 1,80m - Profundidad: 0,35m | Puertas: 3 | Cajones: 3"
    }
   ]
@@ -1805,23 +1805,23 @@
   "categoria": "Muebles de cocina",
   "subcategoria": "Cristaleros y vitrinas",
   "medidas": null,
-  "precio": 236900,
+  "precio": 239200,
   "foto": "/fotos/vitrina-provenzal-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "0,60m",
-    "precio": 236900,
+    "precio": 239200,
     "ficha": "Alto: 1,80m - Profundidad: 0,35m | Puertas: 2 - Cajones: 2"
    },
    {
     "medida": "0,80m",
-    "precio": 264500,
+    "precio": 266800,
     "ficha": "Alto: 1,80m - Profundidad: 0,35m | Puertas: 2 - Cajones: 2"
    },
    {
     "medida": "1,20m",
-    "precio": 358800,
+    "precio": 351900,
     "ficha": "Alto: 1,80m - Profundidad: 0,35m | Puertas: 3 - Cajones: 2"
    }
   ]
@@ -2030,33 +2030,33 @@
   "categoria": "Roperos y vestidores",
   "subcategoria": "Roperos y vestidores",
   "medidas": null,
-  "precio": 220800,
+  "precio": 243800,
   "foto": "/fotos/ropero-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "0,40m",
-    "precio": 220800,
+    "precio": 243800,
     "ficha": "Alto: 1,80m - Profundidad: 0,55m | Puertas: 1 - Cajones: 1"
    },
    {
     "medida": "0,80m",
-    "precio": 239200,
+    "precio": 308200,
     "ficha": "Alto: 1,80m - Profundidad: 0,55m | Puertas: 2 - Cajones: 3"
    },
    {
     "medida": "1,20m",
-    "precio": 427800,
+    "precio": 418600,
     "ficha": "Alto: 1,80m - Profundidad: 0,55m | Puertas: 4 - Cajones: 4"
    },
    {
     "medida": "1,60m",
-    "precio": 607200,
+    "precio": 588800,
     "ficha": "Alto: 1,80m - Profundidad: 0,55m | Puertas: 6 - Cajones: 5"
    },
    {
     "medida": "2,00m",
-    "precio": 673900,
+    "precio": 655500,
     "ficha": "Alto: 1,80m - Profundidad: 0,55m | Puertas: 6 - Cajones: 7"
    }
   ]
@@ -2067,33 +2067,33 @@
   "categoria": "Roperos y vestidores",
   "subcategoria": "Roperos y vestidores",
   "medidas": null,
-  "precio": 108100,
+  "precio": 117300,
   "foto": "/fotos/alzada-para-ropero-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "0,40m",
-    "precio": 108100,
+    "precio": 117300,
     "ficha": "Profundidad: 0,55m | Puertas: 1"
    },
    {
     "medida": "0,80m",
-    "precio": 126500,
+    "precio": 133400,
     "ficha": "Profundidad: 0,55m | Puertas: 2"
    },
    {
     "medida": "1,20m",
-    "precio": 142600,
+    "precio": 149500,
     "ficha": "Profundidad: 0,55m | Puertas: 3"
    },
    {
     "medida": "1,60m",
-    "precio": 234600,
+    "precio": 239200,
     "ficha": "Profundidad: 0,55m | Puertas: 4"
    },
    {
     "medida": "2,00m",
-    "precio": 269100,
+    "precio": 266800,
     "ficha": "Profundidad: 0,55m | Puertas: 5"
    }
   ]
@@ -2266,18 +2266,18 @@
   "categoria": "Dormitorio",
   "subcategoria": "Mesas de luz",
   "medidas": null,
-  "precio": 78200,
+  "precio": 75900,
   "foto": "/fotos/mesa-de-luz-nordica-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "0,40m (1 Cajón)",
-    "precio": 78200,
+    "precio": 75900,
     "ficha": "Alto: 0,70m - Profundidad: 0,35m | Cajones: 1"
    },
    {
     "medida": "0,50m (2 Cajones)",
-    "precio": 110400,
+    "precio": 105800,
     "ficha": "Alto: 0,70m - Profundidad: 0,35m | Cajones: 2"
    }
   ]
@@ -2288,7 +2288,7 @@
   "categoria": "Dormitorio",
   "subcategoria": "Mesas de luz",
   "medidas": "0,45m",
-  "precio": 110400,
+  "precio": 103500,
   "foto": "/fotos/mesa-de-luz-provenzal-en-crudo.jpg",
   "crudo": true,
   "ficha": "Alto: 0,70m - Profundidad: 0,35m | Cajones: 3"
@@ -2299,7 +2299,7 @@
   "categoria": "Dormitorio",
   "subcategoria": "Mesas de luz",
   "medidas": "0,40m",
-  "precio": 87400,
+  "precio": 85100,
   "foto": "/fotos/mesa-de-luz-arpillera-en-crudo.jpg",
   "crudo": true,
   "ficha": "Alto: 0,70m - Profundidad: 0,35m | Cajones: 1"
@@ -2310,7 +2310,7 @@
   "categoria": "Dormitorio",
   "subcategoria": "Mesas de luz",
   "medidas": "0,40m",
-  "precio": 82800,
+  "precio": 80500,
   "foto": "/fotos/mesa-de-luz-varillada-en-crudo.jpg",
   "crudo": true,
   "ficha": "Alto: 0,60m - Profundidad: 0,30m | Cajones: 1"
@@ -2321,7 +2321,7 @@
   "categoria": "Dormitorio",
   "subcategoria": "Mesas de luz",
   "medidas": "0,40m",
-  "precio": 50600,
+  "precio": 55200,
   "foto": "/fotos/mesa-de-luz-capsula-en-crudo.jpg",
   "crudo": true,
   "ficha": "Alto: 0,68m - Profundidad: 0,30m"
@@ -2343,23 +2343,23 @@
   "categoria": "Dormitorio",
   "subcategoria": "Camas y respaldos",
   "medidas": null,
-  "precio": 190900,
+  "precio": 195500,
   "foto": "/fotos/cama-cruz-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "1 Plaza",
-    "precio": 190900,
+    "precio": 195500,
     "ficha": null
    },
    {
     "medida": "2 Plazas",
-    "precio": 230000,
+    "precio": 243800,
     "ficha": null
    },
    {
     "medida": "Superpuesta",
-    "precio": 342700,
+    "precio": 361100,
     "ficha": null
    }
   ]
@@ -2370,7 +2370,7 @@
   "categoria": "Dormitorio",
   "subcategoria": "Camas y respaldos",
   "medidas": "Nido",
-  "precio": 276000,
+  "precio": 285200,
   "foto": "/fotos/cama-americana-nido-en-crudo.jpg",
   "crudo": true
  },
@@ -2391,7 +2391,7 @@
    },
    {
     "medida": "1,00m",
-    "precio": 287500,
+    "precio": 276000,
     "ficha": "Alto: 0,27m - Profundidad: 1,95m | Cajones: 3"
    },
    {
@@ -2412,23 +2412,23 @@
   "categoria": "Dormitorio",
   "subcategoria": "Camas y respaldos",
   "medidas": null,
-  "precio": 78200,
+  "precio": 82800,
   "foto": "/fotos/respaldo-varillado-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "1,00m",
-    "precio": 78200,
+    "precio": 82800,
     "ficha": null
    },
    {
     "medida": "1,60m",
-    "precio": 101200,
+    "precio": 110400,
     "ficha": null
    },
    {
     "medida": "2,00m",
-    "precio": 184000,
+    "precio": 165600,
     "ficha": null
    }
   ]
@@ -2533,13 +2533,13 @@
   "categoria": "Bahiuts y cómodas",
   "subcategoria": "Cómodas",
   "medidas": null,
-  "precio": 294400,
+  "precio": 282900,
   "foto": "/fotos/comoda-nordica-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "4 Cajones (1,20m Ancho)",
-    "precio": 294400,
+    "precio": 282900,
     "ficha": "Alto: 0,80m - Profundidad: 0,40m | Cajones: 4"
    },
    {
@@ -2555,7 +2555,7 @@
   "categoria": "Bahiuts y cómodas",
   "subcategoria": "Cómodas",
   "medidas": "1,20m Ancho",
-  "precio": 292100,
+  "precio": 271400,
   "foto": "/fotos/comoda-provenzal-en-crudo.jpg",
   "crudo": true,
   "ficha": "Alto: 0,90m - Profundidad: 0,40m | Cajones: 7"
@@ -2566,7 +2566,7 @@
   "categoria": "Bahiuts y cómodas",
   "subcategoria": "Cómodas",
   "medidas": "1,20m Ancho",
-  "precio": 289800,
+  "precio": 305900,
   "foto": "/fotos/comoda-de-9-cajones-en-crudo.jpg",
   "crudo": true,
   "ficha": "Alto: 0,90m - Profundidad: 0,42m | Cajones: 9"
@@ -2577,28 +2577,28 @@
   "categoria": "Bahiuts y cómodas",
   "subcategoria": "Bahiuts",
   "medidas": null,
-  "precio": 248400,
+  "precio": 239200,
   "foto": "/fotos/bahiut-clasico-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "1,20m",
-    "precio": 248400,
+    "precio": 239200,
     "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 3 - Cajones: 3"
    },
    {
     "medida": "1,40m",
-    "precio": 271400,
+    "precio": 262200,
     "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 3 - Cajones: 3"
    },
    {
     "medida": "1,60m",
-    "precio": 296700,
+    "precio": 289800,
     "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 4 - Cajones: 4"
    },
    {
     "medida": "1,80m",
-    "precio": 340400,
+    "precio": 328900,
     "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 4 - Cajones: 4"
    }
   ]
@@ -2609,28 +2609,28 @@
   "categoria": "Bahiuts y cómodas",
   "subcategoria": "Bahiuts",
   "medidas": null,
-  "precio": 266800,
+  "precio": 250700,
   "foto": "/fotos/bahiut-varillado-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "1,20m",
-    "precio": 266800,
+    "precio": 250700,
     "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 3"
    },
    {
     "medida": "1,40m",
-    "precio": 294400,
+    "precio": 280600,
     "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 3"
    },
    {
     "medida": "1,60m",
-    "precio": 333500,
+    "precio": 317400,
     "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 4"
    },
    {
     "medida": "1,80m",
-    "precio": 363400,
+    "precio": 340400,
     "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 4"
    }
   ]
@@ -2641,7 +2641,7 @@
   "categoria": "Bahiuts y cómodas",
   "subcategoria": "Bahiuts",
   "medidas": "1,40m",
-  "precio": 262200,
+  "precio": 253000,
   "foto": "/fotos/bahiut-varillado-con-cajones-en-crudo.jpg",
   "crudo": true,
   "ficha": "Alto: 0,90m - Profundidad: 0,40m | Puertas: 2 - Cajones: 2"
@@ -2652,28 +2652,28 @@
   "categoria": "Bahiuts y cómodas",
   "subcategoria": "Bahiuts",
   "medidas": null,
-  "precio": 264500,
+  "precio": 253000,
   "foto": "/fotos/bahiut-provenzal-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "1,20m",
-    "precio": 264500,
+    "precio": 253000,
     "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 3 - Cajones: 3"
    },
    {
     "medida": "1,40m",
-    "precio": 296700,
+    "precio": 287500,
     "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 3 - Cajones: 3"
    },
    {
     "medida": "1,60m",
-    "precio": 335800,
+    "precio": 322000,
     "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 4 - Cajones: 4"
    },
    {
     "medida": "1,80m",
-    "precio": 363400,
+    "precio": 338100,
     "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 4 - Cajones: 4"
    }
   ]
@@ -2684,28 +2684,28 @@
   "categoria": "Bahiuts y cómodas",
   "subcategoria": "Bahiuts",
   "medidas": null,
-  "precio": 301300,
+  "precio": 276000,
   "foto": "/fotos/bahiut-imperial-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "1,20m",
-    "precio": 301300,
+    "precio": 276000,
     "ficha": "Alto: 0,90m - Profundidad: 0,40m | Puertas: 3 - Cajones: 3"
    },
    {
     "medida": "1,40m",
-    "precio": 333960,
+    "precio": 305900,
     "ficha": "Alto: 0,90m - Profundidad: 0,40m | Puertas: 3 - Cajones: 3"
    },
    {
     "medida": "1,60m",
-    "precio": 367080,
+    "precio": 335800,
     "ficha": "Alto: 0,90m - Profundidad: 0,40m | Puertas: 4 - Cajones: 4"
    },
    {
     "medida": "1,80m",
-    "precio": 397440,
+    "precio": 356500,
     "ficha": "Alto: 0,90m - Profundidad: 0,40m | Puertas: 4 - Cajones: 4"
    }
   ]
@@ -2890,12 +2890,12 @@
    },
    {
     "medida": "1,00m",
-    "precio": 156400,
+    "precio": 154100,
     "ficha": "Alto: 1,80m - Profundidad: 0,30m"
    },
    {
     "medida": "1,20m",
-    "precio": 177100,
+    "precio": 172500,
     "ficha": "Alto: 1,80m - Profundidad: 0,30m"
    }
   ]
@@ -2906,28 +2906,28 @@
   "categoria": "Muebles de decoración",
   "subcategoria": "Bibliotecas",
   "medidas": null,
-  "precio": 133400,
+  "precio": 131100,
   "foto": "/fotos/biblioteca-asia-lisa-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "0,40m",
-    "precio": 133400,
+    "precio": 131100,
     "ficha": "Alto: 1,80m - Profundidad: 0,32m"
    },
    {
     "medida": "0,60m",
-    "precio": 147200,
+    "precio": 142600,
     "ficha": "Alto: 1,80m - Profundidad: 0,32m"
    },
    {
     "medida": "0,80m",
-    "precio": 174800,
+    "precio": 177100,
     "ficha": "Alto: 1,80m - Profundidad: 0,32m"
    },
    {
     "medida": "1,00m",
-    "precio": 216200,
+    "precio": 211600,
     "ficha": "Alto: 1,80m - Profundidad: 0,32m"
    },
    {
@@ -2943,23 +2943,23 @@
   "categoria": "Muebles de decoración",
   "subcategoria": "Bibliotecas",
   "medidas": null,
-  "precio": 184000,
+  "precio": 181700,
   "foto": "/fotos/biblioteca-asia-repartida-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "0,80m",
-    "precio": 184000,
+    "precio": 181700,
     "ficha": "Alto: 1,80m - Profundidad: 0,32m"
    },
    {
     "medida": "1,00m",
-    "precio": 227700,
+    "precio": 225400,
     "ficha": "Alto: 1,80m - Profundidad: 0,32m"
    },
    {
     "medida": "1,20m",
-    "precio": 250700,
+    "precio": 253000,
     "ficha": "Alto: 1,80m - Profundidad: 0,32m"
    }
   ]
@@ -2986,7 +2986,7 @@
    },
    {
     "medida": "0,80m",
-    "precio": 133400,
+    "precio": 138000,
     "ficha": "Alto: 1,80m - Profundidad: 0,30m"
    },
    {
@@ -2996,7 +2996,7 @@
    },
    {
     "medida": "1,20m",
-    "precio": 158700,
+    "precio": 161000,
     "ficha": "Alto: 1,80m - Profundidad: 0,30m"
    }
   ]
@@ -3018,7 +3018,7 @@
   "categoria": "Muebles de decoración",
   "subcategoria": "Bibliotecas",
   "medidas": "0,80m",
-  "precio": 142600,
+  "precio": 138000,
   "foto": "/fotos/biblioteca-nordica-con-puertas-varilladas-en-crudo.jpg",
   "crudo": true,
   "ficha": "Alto: 1,80m - Profundidad: 0,32m | Puertas: 2"
@@ -3220,7 +3220,7 @@
   "categoria": "Sillas y banquetas",
   "subcategoria": "Sillas",
   "medidas": null,
-  "precio": 39100,
+  "precio": 42090,
   "foto": "/fotos/silla-hindu-maciza-en-crudo.jpg",
   "crudo": true,
   "ficha": "Alto: 0,98m - Profundidad: 0,45m"
@@ -3231,7 +3231,7 @@
   "categoria": "Sillas y banquetas",
   "subcategoria": "Sillas",
   "medidas": null,
-  "precio": 41400,
+  "precio": 42090,
   "foto": "/fotos/silla-6-fajas-en-crudo.jpg",
   "crudo": true,
   "ficha": "Alto: 0,98m - Profundidad: 0,45m"
@@ -3242,7 +3242,7 @@
   "categoria": "Sillas y banquetas",
   "subcategoria": "Sillas",
   "medidas": null,
-  "precio": 29900,
+  "precio": 31280,
   "foto": "/fotos/silla-economica-en-crudo.jpg",
   "crudo": true,
   "ficha": "Alto: 0,95m - Profundidad: 0,45m"
@@ -3253,7 +3253,7 @@
   "categoria": "Sillas y banquetas",
   "subcategoria": "Sillas",
   "medidas": null,
-  "precio": 32200,
+  "precio": 33810,
   "foto": "/fotos/silla-sofia-en-crudo.jpg",
   "crudo": true,
   "ficha": "Alto: 0,97m - Profundidad: 0,45m"
