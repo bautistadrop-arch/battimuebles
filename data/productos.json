@@ -1332,23 +1332,23 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas ratonas",
   "medidas": null,
-  "precio": 82800,
+  "precio": 97800,
   "foto": "/fotos/mesa-ratona-varillada-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "0,80m",
-    "precio": 82800,
+    "precio": 97800,
     "ficha": "Alto: 0,45m - Profundidad: 0,60m"
    },
    {
     "medida": "1,00m",
-    "precio": 94300,
+    "precio": 109300,
     "ficha": "Alto: 0,45m - Profundidad: 0,60m"
    },
    {
     "medida": "1,20m",
-    "precio": 98900,
+    "precio": 113900,
     "ficha": "Alto: 0,45m - Profundidad: 0,60m"
    }
   ]
@@ -1359,18 +1359,18 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas ratonas",
   "medidas": null,
-  "precio": 57500,
+  "precio": 72500,
   "foto": "/fotos/mesa-ratona-redonda-varillada-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "0,50m (0,40m Alto)",
-    "precio": 57500,
+    "precio": 72500,
     "ficha": "Alto: 0,40m - Profundidad: Redonda"
    },
    {
     "medida": "0,60m (0,49m Alto)",
-    "precio": 64400,
+    "precio": 79400,
     "ficha": "Alto: 0,49m - Profundidad: Redonda"
    }
   ]
@@ -1381,23 +1381,23 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas ratonas",
   "medidas": null,
-  "precio": 41400,
+  "precio": 56400,
   "foto": "/fotos/mesa-ratona-vintage-en-crudo.jpg",
   "crudo": true,
   "variantes": [
    {
     "medida": "0,40m",
-    "precio": 41400,
+    "precio": 56400,
     "ficha": null
    },
    {
     "medida": "0,50m",
-    "precio": 48300,
+    "precio": 63300,
     "ficha": null
    },
    {
     "medida": "0,60m",
-    "precio": 52900,
+    "precio": 67900,
     "ficha": null
    }
   ]
@@ -1408,7 +1408,7 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas ratonas",
   "medidas": "0,60m",
-  "precio": 66700,
+  "precio": 81700,
   "foto": "/fotos/mesa-ratona-capsula-en-crudo.jpg",
   "crudo": true
  },
@@ -1418,7 +1418,7 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas ratonas",
   "medidas": "1,00m",
-  "precio": 89700,
+  "precio": 104700,
   "foto": "/fotos/mesa-ratona-capsula-bombe-en-crudo.jpg",
   "crudo": true,
   "ficha": "Alto: 0,38m - Profundidad: 0,50m"
@@ -1429,7 +1429,7 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas ratonas",
   "medidas": null,
-  "precio": 59800,
+  "precio": 74800,
   "foto": "/fotos/mesa-ratona-gota-en-crudo.jpg",
   "crudo": true
  },
@@ -1439,7 +1439,7 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas ratonas",
   "medidas": null,
-  "precio": 59800,
+  "precio": 74800,
   "foto": "/fotos/mesa-ratona-ovalada-en-crudo.jpg",
   "crudo": true
  },
@@ -1449,7 +1449,7 @@
   "categoria": "Mesas",
   "subcategoria": "Mesas ratonas",
   "medidas": null,
-  "precio": 59800,
+  "precio": 74800,
   "foto": "/fotos/mesa-ratona-boomerang-en-crudo.jpg",
   "crudo": true
  },
