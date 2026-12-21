@@ -31,13 +31,13 @@ Con `"precio": null` el producto aparece como “Consultar precio”. Con `"foto
 
 El carrito queda guardado en el navegador. Al finalizar, el cliente completa sus datos y se abre WhatsApp con el pedido listo para enviar a +54 9 11 3946-9236. En la página no se cobra nada (Mercado Pago queda para más adelante).
 
-## Publicación (Cloudflare Pages)
+## Publicación (Cloudflare)
 
 Proyecto conectado a este repositorio:
 
 - Comando de build: `node build.mjs`
 - Carpeta de salida: `dist`
 
-Si el dominio final no es `battimuebles.pages.dev`, cambiá `url` en `data/config.mjs` (lo usa el sitemap) o definí la variable `SITE_URL` en Cloudflare.
+Si el dominio final no es `battimuebles.bautistadrop.workers.dev`, cambiá `url` en `data/config.mjs` (lo usa el sitemap) o definí la variable `SITE_URL` en Cloudflare.
 
 > Catálogo, precios y fotos provisorios, tomados del catálogo del local. Reemplazalos por los propios cuando estén listos.
