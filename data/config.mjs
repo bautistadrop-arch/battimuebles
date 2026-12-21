@@ -1,6 +1,6 @@
 // Datos del negocio y de la página de inicio. Editá acá teléfono, dirección y productos destacados.
 export const site = {
-  url: 'https://battimuebles.bautistadrop.workers.dev',
+  url: 'https://battimuebles.pages.dev',
   whatsapp: '5491150209509',
   whatsappLabel: '+54 9 11 5020-9509',
   whatsappDefault: '¡Hola, BATTI! Quiero hacer una consulta.',
