@@ -2,7 +2,7 @@
 // Uso: node build.mjs   (variable opcional SITE_URL para el sitemap y las URLs canónicas)
 import { readFileSync, writeFileSync, mkdirSync, cpSync, rmSync } from 'node:fs';
 import { dirname, join } from 'node:path';
-import { site, categoryOrder, home } from './data/config.mjs';
+import { site, categoryOrder, home, promoBar } from './data/config.mjs';
 import { icon, iconPaths } from './src/icons.mjs';
 
 const SITE_URL = (process.env.SITE_URL || site.url).replace(/\/$/, '');
@@ -39,6 +39,20 @@ function productCard(p, novelty = false) {
 
 const nav = [['Inicio', '/'], ['Catálogo', '/catalogo/'], ['Muebles a medida', '/muebles-a-medida/'], ['Quiénes somos', '/quienes-somos/'], ['Contacto', '/contacto/']];
 
+function promoStrip() {
+  const items = promoBar.map(([i, t, href]) => {
+    const url = href === 'whatsapp' ? esc(whatsapp()) + '" target="_blank" rel="noopener noreferrer' : href;
+    return `<a href="${url}">${icon(i, 14)}<span>${esc(t)}</span></a><span class="promo-dot" aria-hidden="true">✦</span>`;
+  }).join('');
+  return `<div class="announcement promo-bar" aria-label="Novedades de BATTI"><div class="promo-track"><div class="promo-group">${items}</div><div class="promo-group" aria-hidden="true">${items.replace(/<a /g, '<a tabindex="-1" ')}</div></div></div>`;
+}
+
+function heroSlides() {
+  const slides = pick(home.heroSlides).filter(p => p.foto);
+  return `<div class="hero-visual" data-slider>${slides.map((p, i) => `<figure class="hero-slide${i ? '' : ' active'}" data-slide><img src="${p.foto}" alt="${esc(p.nombre)}"${i ? ' loading="lazy"' : ' fetchpriority="high"'}><figcaption><a href="/producto/${p.slug}/" class="hero-tag"><span class="eyebrow">${esc(p.categoria)}</span><strong>${esc(p.nombre)}</strong><span>${price(p)} <em>Ver ${icon('arrowRight', 14)}</em></span></a></figcaption></figure>`).join('')}
+<div class="hero-controls"><button data-prev-slide aria-label="Foto anterior">${icon('arrowRight', 18)}</button><div class="hero-dots">${slides.map((p, i) => `<button data-dot="${i}" aria-label="Ver ${esc(p.nombre)}"${i ? '' : ' class="active"'}><span></span></button>`).join('')}</div><button data-next-slide aria-label="Foto siguiente">${icon('arrowRight', 18)}</button></div></div>`;
+}
+
 function layout({ title, description, path, body, image, noindex = false, jsonld }) {
   const fullTitle = `${title} | BATTI MUEBLES`;
   const url = SITE_URL + path;
@@ -71,7 +85,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
 </head>
 <body>
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
-<header class="site-header"><div class="announcement"><span>Diseñamos espacios. Creamos hogar.</span><span>${icon('truck', 14)} Envíos a todo el país</span></div>
+<header class="site-header">${promoStrip()}
 <div class="nav-wrap container"><a href="/" aria-label="BATTI - Inicio">${logo()}</a><nav class="desktop-nav" aria-label="Navegación principal">${navLinks}</nav>
 <div class="header-actions"><a href="/catalogo/" aria-label="Buscar muebles">${icon('search', 21)}</a><span class="action-divider"></span><button data-open-cart aria-label="Abrir carrito">${icon('bag', 22)}<span class="cart-count" data-cart-count>0</span></button><button class="mobile-toggle" data-open-menu aria-label="Abrir menú">${icon('menu', 25)}</button></div></div></header>
 <main id="contenido">
@@ -111,7 +125,7 @@ const storeLd = {
   }).join('');
   const benefits = [['hammer', 'Fabricación propia', 'Calidad en cada detalle'], ['ruler', 'Trabajos a medida', 'Pensados para tu espacio'], ['truck', 'Envíos a todo el país', 'Llegamos hasta tu hogar'], ['card', 'Elegí cómo pagar', 'Transferencia, efectivo o tarjeta']]
     .map(([i, t, s]) => `<div>${icon(i, 27, 1.3)}<div><strong>${t}</strong><span>${s}</span></div></div>`).join('');
-  const body = `<section class="hero"><img class="hero-image" src="/${home.heroImage}" alt="${esc(home.heroCaption)}" fetchpriority="high"><div class="hero-shade"></div><div class="container hero-content"><span class="hero-eyebrow"><span></span> DISEÑO QUE SE SIENTE EN CASA</span><h1>Muebles de calidad<br>para transformar<br><em>tus espacios.</em></h1><p>Diseños que inspiran. Calidad que perdura.<br>Encontrá el mueble que va con vos.</p><div class="hero-buttons"><a href="/catalogo/" class="button light">Ver catálogo ${icon('arrowRight', 18)}</a>${waLink(undefined, undefined, 'button hero-outline')}</div><div class="hero-note"><span class="small-line"></span> FABRICACIÓN PROPIA · LUJÁN, BUENOS AIRES</div></div><span class="hero-caption">${esc(home.heroCaption)}</span></section>
+  const body = `<section class="hero hero-split"><div class="container hero-content"><span class="hero-eyebrow"><span></span> DISEÑO QUE SE SIENTE EN CASA</span><h1>Muebles de calidad<br>para transformar<br><em>tus espacios.</em></h1><p>Diseños que inspiran. Calidad que perdura.<br>Encontrá el mueble que va con vos.</p><div class="hero-buttons"><a href="/catalogo/" class="button light">Ver catálogo ${icon('arrowRight', 18)}</a>${waLink(undefined, undefined, 'button hero-outline')}</div><div class="hero-note"><span class="small-line"></span> FABRICACIÓN PROPIA · LUJÁN, BUENOS AIRES</div></div>${heroSlides()}</section>
 <section class="benefits"><div class="container benefits-grid">${benefits}</div></section>
 <section class="section container"><div class="section-top"><div><span class="eyebrow">CADA RINCÓN, UNA POSIBILIDAD</span><h2>Encontrá tu próximo mueble</h2></div><a href="/catalogo/" class="text-link">Ver todas las categorías ${icon('arrowRight', 17)}</a></div><div class="category-grid">${cats}</div></section>
 <section class="section featured-section"><div class="container"><div class="section-top"><div><span class="eyebrow">ELEGIDOS PARA VOS</span><h2>Diseños que enamoran</h2></div><a href="/catalogo/" class="text-link">Ver todo el catálogo ${icon('arrowRight', 17)}</a></div><div class="product-grid home-products">${pick(home.featured).map(p => productCard(p)).join('')}</div></div></section>

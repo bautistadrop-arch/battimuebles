@@ -14,7 +14,19 @@ export const site = {
 
 export const categoryOrder = ['Mesas', 'Sillas y banquetas', 'Bahiuts y cómodas', 'Racks para TV', 'Muebles de cocina', 'Alacenas y bajo mesadas', 'Islas de cocina', 'Roperos y vestidores', 'Dormitorio', 'Muebles de decoración', 'Yute y mimbre'];
 
+// Mensajes de la barra animada de arriba: [ícono, texto, link]
+export const promoBar = [
+  ['hammer', 'Fabricación propia en Luján', '/quienes-somos/'],
+  ['truck', 'Envíos a todo el país', '/envios-y-pagos/'],
+  ['ruler', 'Hacemos tu mueble a medida', '/muebles-a-medida/'],
+  ['card', 'Pagá con transferencia, efectivo o tarjeta', '/envios-y-pagos/'],
+  ['pin', 'Retiro en el local · Colectora Oeste Km 67', '/contacto/'],
+  ['message', 'Consultanos por WhatsApp', 'whatsapp'],
+];
+
 export const home = {
+  // Fotos que van rotando en el banner principal (slug del producto)
+  heroSlides: ['isla-campera-1-40', 'rack-flotante', 'bahiut-americano', 'comoda-chifo', 'mesa-redonda-gervasoni'],
   heroImage: 'fotos/isla-campera-1-40.jpg',
   heroCaption: 'Isla Campera 1,40',
   customImage: 'fotos/bahiut-americano.jpg',

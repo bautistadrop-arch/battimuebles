@@ -90,6 +90,34 @@
   overlay?.addEventListener('click', closeSheets);
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheets(); });
 
+  // ---------- Banner con fotos que rotan ----------
+  const slider = $('[data-slider]');
+  if (slider) {
+    const slides = $$('[data-slide]', slider), dots = $$('[data-dot]', slider);
+    const MS = 6000, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    slider.style.setProperty('--slide-ms', MS + 'ms');
+    let cur = 0, timer = null, left = MS, started = 0;
+    const schedule = () => { clearTimeout(timer); if (still || slider.classList.contains('paused')) return; started = Date.now(); timer = setTimeout(() => show(cur + 1), left); };
+    const show = n => {
+      cur = (n + slides.length) % slides.length;
+      slides.forEach((s, i) => s.classList.toggle('active', i === cur));
+      dots.forEach((d, i) => { d.classList.remove('active'); if (i === cur) { void d.offsetWidth; d.classList.add('active'); } });
+      left = MS; schedule();
+    };
+    const pause = () => { if (slider.classList.contains('paused')) return; slider.classList.add('paused'); clearTimeout(timer); left = Math.max(300, left - (Date.now() - started)); };
+    const resume = () => { slider.classList.remove('paused'); schedule(); };
+    $('[data-next-slide]', slider).addEventListener('click', () => show(cur + 1));
+    $('[data-prev-slide]', slider).addEventListener('click', () => show(cur - 1));
+    dots.forEach(d => d.addEventListener('click', () => show(+d.dataset.dot)));
+    slider.addEventListener('mouseenter', pause);
+    slider.addEventListener('mouseleave', resume);
+    let x0 = null;
+    slider.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+    slider.addEventListener('touchend', e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(cur + (dx < 0 ? 1 : -1)); x0 = null; });
+    document.addEventListener('visibilitychange', () => (document.hidden ? pause() : resume()));
+    show(0);
+  }
+
   // ---------- Ficha de producto ----------
   let detailQty = 1;
   $$('[data-qty]').forEach(b => b.addEventListener('click', () => {
