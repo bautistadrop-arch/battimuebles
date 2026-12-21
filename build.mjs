@@ -54,7 +54,7 @@ function heroSlides() {
 }
 
 function layout({ title, description, path, body, image, noindex = false, jsonld }) {
-  const fullTitle = `${title} | BATTI MUEBLES`;
+  const fullTitle = path === '/' ? title : `${title} | BATTI MUEBLES`;
   const url = SITE_URL + path;
   const ogImage = SITE_URL + (image || '/' + home.heroImage);
   const navLinks = nav.map(([label, href]) => `<a href="${href}"${(href === '/' ? path === '/' : path.startsWith(href)) ? ' class="active"' : ''}>${label}</a>`).join('');
@@ -132,7 +132,7 @@ const storeLd = {
 <section class="custom-banner container"><div class="custom-image"><img src="/${home.customImage}" alt="Mueble de BATTI" loading="lazy"><span>HECHO PARA VOS</span></div><div class="custom-content"><span class="eyebrow">TU IDEA. NUESTRO OFICIO.</span><h2>Tu espacio es único.<br><em>Tu mueble también.</em></h2><p>¿Tenés algo en mente? Lo hacemos realidad. Diseñamos y fabricamos muebles a medida para que cada rincón se sienta tuyo.</p><a href="/muebles-a-medida/" class="button">Conocé nuestros trabajos a medida ${icon('arrowRight', 18)}</a></div></section>
 <section class="section container"><div class="section-top"><div><span class="eyebrow">NUEVAS IDEAS PARA TU HOGAR</span><h2>Novedades para descubrir</h2></div><a href="/catalogo/" class="text-link">Explorar novedades ${icon('arrowRight', 17)}</a></div><div class="product-grid home-products">${pick(home.novelties).map(p => productCard(p, true)).join('')}</div><p class="section-footnote">Una selección de nuestro catálogo para inspirarte. Consultanos por ofertas vigentes.</p></section>
 <section class="visit-strip"><div class="container"><div><span class="eyebrow">TE ESPERAMOS EN LUJÁN</span><h2>Vení a encontrar eso que buscás.</h2><p>${site.address}, ${site.city}.</p></div><a href="/contacto/" class="button outline">Conocé nuestro local ${icon('arrowUpRight', 18)}</a></div></section>`;
-  write('index.html', layout({ title: 'Muebles que hacen hogar', description: `Descubrí BATTI MUEBLES: muebles de calidad, fabricación propia y trabajos a medida en Luján. Explorá ${products.length} productos. Envíos a todo el país.`, path: '/', body, jsonld: storeLd }));
+  write('index.html', layout({ title: 'Batti Muebles | Mueblería y deco en Luján', description: `Batti Muebles, mueblería y deco en Luján, Buenos Aires: muebles de calidad, fabricación propia y trabajos a medida. Explorá ${products.length} productos. Envíos a todo el país.`, path: '/', body, jsonld: storeLd }));
 }
 
 // ---------- Catálogo ----------
