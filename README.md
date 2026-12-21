@@ -29,7 +29,7 @@ Con `"precio": null` el producto aparece como “Consultar precio”. Con `"foto
 
 ## Cómo compra el cliente
 
-El carrito queda guardado en el navegador. Al finalizar, el cliente completa sus datos y se abre WhatsApp con el pedido listo para enviar a +54 9 11 3946-9236. En la página no se cobra nada (Mercado Pago queda para más adelante).
+El carrito queda guardado en el navegador. Al finalizar, el cliente completa sus datos y se abre WhatsApp con el pedido listo para enviar a +54 9 11 5020-9509. En la página no se cobra nada (Mercado Pago queda para más adelante).
 
 ## Publicación (Cloudflare)
 
