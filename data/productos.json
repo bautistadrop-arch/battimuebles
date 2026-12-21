@@ -729,6 +729,157 @@
   "foto": "/fotos/rack-flotante.jpg"
  },
  {
+  "slug": "rack-capsula-en-crudo",
+  "nombre": "Rack Cápsula en crudo",
+  "categoria": "Racks para TV",
+  "subcategoria": "Racks TV",
+  "medidas": null,
+  "precio": 94300,
+  "foto": "/fotos/rack-capsula-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,20m",
+    "precio": 94300,
+    "ficha": "Alto: 0,65m - Profundidad: 0,30m"
+   },
+   {
+    "medida": "1,40m",
+    "precio": 110400,
+    "ficha": "Alto: 0,65m - Profundidad: 0,30m"
+   }
+  ]
+ },
+ {
+  "slug": "rack-2-puertas-varilladas-en-crudo",
+  "nombre": "Rack 2 Puertas Varilladas en crudo",
+  "categoria": "Racks para TV",
+  "subcategoria": "Racks TV",
+  "medidas": null,
+  "precio": 174800,
+  "foto": "/fotos/rack-2-puertas-varilladas-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,40m",
+    "precio": 174800,
+    "ficha": "Alto: 0,55m - Profundidad: 0,41m | Puertas: 2"
+   },
+   {
+    "medida": "1,60m",
+    "precio": 195500,
+    "ficha": "Alto: 0,55m - Profundidad: 0,41m | Puertas: 2"
+   }
+  ]
+ },
+ {
+  "slug": "rack-puertas-varilladas-en-crudo",
+  "nombre": "Rack Puertas Varilladas en crudo",
+  "categoria": "Racks para TV",
+  "subcategoria": "Racks TV",
+  "medidas": null,
+  "precio": 177100,
+  "foto": "/fotos/rack-puertas-varilladas-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,20m",
+    "precio": 177100,
+    "ficha": "Alto: 0,70m - Profundidad: 0,40m | Puertas: 3"
+   },
+   {
+    "medida": "1,40m",
+    "precio": 202400,
+    "ficha": "Alto: 0,70m - Profundidad: 0,40m | Puertas: 4"
+   },
+   {
+    "medida": "1,60m",
+    "precio": 227700,
+    "ficha": "Alto: 0,70m - Profundidad: 0,40m | Puertas: 4"
+   }
+  ]
+ },
+ {
+  "slug": "rack-nordico-con-guias-en-crudo",
+  "nombre": "Rack Nórdico con Guias en crudo",
+  "categoria": "Racks para TV",
+  "subcategoria": "Racks TV",
+  "medidas": null,
+  "precio": 209300,
+  "foto": "/fotos/rack-nordico-con-guias-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,40m",
+    "precio": 209300,
+    "ficha": "Alto: 0,55m - Profundidad: 0,42m | Cajones: 4"
+   },
+   {
+    "medida": "1,60m",
+    "precio": 227700,
+    "ficha": "Alto: 0,55m - Profundidad: 0,42m | Cajones: 4"
+   }
+  ]
+ },
+ {
+  "slug": "rack-nordico-en-crudo",
+  "nombre": "Rack Nórdico en crudo",
+  "categoria": "Racks para TV",
+  "subcategoria": "Racks TV",
+  "medidas": null,
+  "precio": 124200,
+  "foto": "/fotos/rack-nordico-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,20m",
+    "precio": 124200,
+    "ficha": "Alto: 0,50m - Profundidad: 0,35m | Cajones: 2"
+   },
+   {
+    "medida": "1,40m",
+    "precio": 147200,
+    "ficha": "Alto: 0,50m - Profundidad: 0,35m | Cajones: 3"
+   },
+   {
+    "medida": "1,60m",
+    "precio": 161000,
+    "ficha": "Alto: 0,50m - Profundidad: 0,35m | Cajones: 3"
+   }
+  ]
+ },
+ {
+  "slug": "rack-nordico-2-00m-en-crudo",
+  "nombre": "Rack Nórdico 2.00m en crudo",
+  "categoria": "Racks para TV",
+  "subcategoria": "Racks TV",
+  "medidas": "2,00m",
+  "precio": 347300,
+  "foto": "/fotos/rack-nordico-2-00m-en-crudo.jpg",
+  "crudo": true,
+  "ficha": "Alto: 0,50m - Profundidad: 0,35m | Cajones: 6"
+ },
+ {
+  "slug": "lcd-arpillera-2-puertas-en-crudo",
+  "nombre": "LCD Arpillera 2 Puertas en crudo",
+  "categoria": "Racks para TV",
+  "subcategoria": "Racks TV",
+  "medidas": null,
+  "precio": null,
+  "foto": "/fotos/lcd-arpillera-2-puertas-en-crudo.jpg",
+  "crudo": true
+ },
+ {
+  "slug": "lcd-nordico-2-puertas-en-crudo",
+  "nombre": "LCD Nórdico 2 Puertas en crudo",
+  "categoria": "Racks para TV",
+  "subcategoria": "Racks TV",
+  "medidas": null,
+  "precio": null,
+  "foto": "/fotos/lcd-nordico-2-puertas-en-crudo.jpg",
+  "crudo": true
+ },
+ {
   "slug": "sillon-matera",
   "nombre": "Sillón Matera",
   "categoria": "Sillas y banquetas",
@@ -916,6 +1067,367 @@
   "medidas": "",
   "precio": 190000,
   "foto": "/fotos/ratona-craft-rectangular.jpg"
+ },
+ {
+  "slug": "mesa-de-arrime-nordica-en-crudo",
+  "nombre": "Mesa de Arrime Nórdica en crudo",
+  "categoria": "Mesas",
+  "subcategoria": "Mesas de arrime y LCD",
+  "medidas": null,
+  "precio": 59800,
+  "foto": "/fotos/mesa-de-arrime-nordica-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,00m",
+    "precio": 59800,
+    "ficha": "Alto: 0,90m - Profundidad: 0,30m"
+   },
+   {
+    "medida": "1,20m",
+    "precio": 66700,
+    "ficha": "Alto: 0,90m - Profundidad: 0,30m"
+   }
+  ]
+ },
+ {
+  "slug": "mesa-de-arrime-nordica-varillada-en-crudo",
+  "nombre": "Mesa de Arrime Nórdica Varillada en crudo",
+  "categoria": "Mesas",
+  "subcategoria": "Mesas de arrime y LCD",
+  "medidas": null,
+  "precio": 71300,
+  "foto": "/fotos/mesa-de-arrime-nordica-varillada-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,00m",
+    "precio": 71300,
+    "ficha": "Alto: 0,90m - Profundidad: 0,30m"
+   },
+   {
+    "medida": "1,20m",
+    "precio": 80500,
+    "ficha": "Alto: 0,90m - Profundidad: 0,30m"
+   }
+  ]
+ },
+ {
+  "slug": "mesa-de-arrime-varillada-en-crudo",
+  "nombre": "Mesa de Arrime Varillada en crudo",
+  "categoria": "Mesas",
+  "subcategoria": "Mesas de arrime y LCD",
+  "medidas": null,
+  "precio": 128800,
+  "foto": "/fotos/mesa-de-arrime-varillada-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,00m",
+    "precio": 128800,
+    "ficha": "Alto: 0,90m - Profundidad: 0,35m | Cajones: 2"
+   },
+   {
+    "medida": "1,20m",
+    "precio": 138000,
+    "ficha": "Alto: 0,90m - Profundidad: 0,35m | Cajones: 2"
+   }
+  ]
+ },
+ {
+  "slug": "mesa-de-arrime-retro-en-crudo",
+  "nombre": "Mesa de Arrime Retro en crudo",
+  "categoria": "Mesas",
+  "subcategoria": "Mesas de arrime y LCD",
+  "medidas": "0,90m",
+  "precio": 52900,
+  "foto": "/fotos/mesa-de-arrime-retro-en-crudo.jpg",
+  "crudo": true
+ },
+ {
+  "slug": "mesa-de-arrime-capsula-en-crudo",
+  "nombre": "Mesa de Arrime Cápsula en crudo",
+  "categoria": "Mesas",
+  "subcategoria": "Mesas de arrime y LCD",
+  "medidas": "1,00m",
+  "precio": 94300,
+  "foto": "/fotos/mesa-de-arrime-capsula-en-crudo.jpg",
+  "crudo": true,
+  "ficha": "Alto: 0,84m - Profundidad: 0,30m"
+ },
+ {
+  "slug": "mesa-gervasoni-en-crudo",
+  "nombre": "Mesa Gervasoni en crudo",
+  "categoria": "Mesas",
+  "subcategoria": "Mesas",
+  "medidas": null,
+  "precio": 402500,
+  "foto": "/fotos/mesa-gervasoni-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,00m",
+    "precio": 402500,
+    "ficha": "Alto: 0,80m"
+   },
+   {
+    "medida": "1,20m",
+    "precio": 432400,
+    "ficha": "Alto: 0,80m"
+   }
+  ]
+ },
+ {
+  "slug": "mesa-redonda-3x3-en-crudo",
+  "nombre": "Mesa Redonda 3x3 en crudo",
+  "categoria": "Mesas",
+  "subcategoria": "Mesas",
+  "medidas": null,
+  "precio": 335800,
+  "foto": "/fotos/mesa-redonda-3x3-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,00m",
+    "precio": 335800,
+    "ficha": "Alto: 0,80m"
+   },
+   {
+    "medida": "1,20m",
+    "precio": 370300,
+    "ficha": "Alto: 0,80m"
+   }
+  ]
+ },
+ {
+  "slug": "mesa-vintage-en-crudo",
+  "nombre": "Mesa Vintage en crudo",
+  "categoria": "Mesas",
+  "subcategoria": "Mesas",
+  "medidas": null,
+  "precio": 363400,
+  "foto": "/fotos/mesa-vintage-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,00m",
+    "precio": 363400,
+    "ficha": "Alto: 0,80m"
+   },
+   {
+    "medida": "1,20m",
+    "precio": 391000,
+    "ficha": "Alto: 0,80m"
+   }
+  ]
+ },
+ {
+  "slug": "mesa-tradicional-en-crudo",
+  "nombre": "Mesa Tradicional en crudo",
+  "categoria": "Mesas",
+  "subcategoria": "Mesas",
+  "medidas": null,
+  "precio": 234600,
+  "foto": "/fotos/mesa-tradicional-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,20m",
+    "precio": 234600,
+    "ficha": "Alto: 0,80m - Profundidad: 0,80m"
+   },
+   {
+    "medida": "1,40m",
+    "precio": 273700,
+    "ficha": "Alto: 0,80m - Profundidad: 0,80m"
+   },
+   {
+    "medida": "1,60m",
+    "precio": 308200,
+    "ficha": "Alto: 0,80m - Profundidad: 0,80m"
+   },
+   {
+    "medida": "1,80m",
+    "precio": 340400,
+    "ficha": "Alto: 0,80m - Profundidad: 0,80m"
+   }
+  ]
+ },
+ {
+  "slug": "mesa-trampa-en-crudo",
+  "nombre": "Mesa Trampa en crudo",
+  "categoria": "Mesas",
+  "subcategoria": "Mesas",
+  "medidas": null,
+  "precio": 524400,
+  "foto": "/fotos/mesa-trampa-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,30m a 1,80m",
+    "precio": 524400,
+    "ficha": "Alto: 0,80m - Profundidad: 0,80m"
+   },
+   {
+    "medida": "1,70m a 2,20m",
+    "precio": 673900,
+    "ficha": "Alto: 0,80m - Profundidad: 0,80m"
+   }
+  ]
+ },
+ {
+  "slug": "mesa-romana-en-crudo",
+  "nombre": "Mesa Romana en crudo",
+  "categoria": "Mesas",
+  "subcategoria": "Mesas",
+  "medidas": null,
+  "precio": 510600,
+  "foto": "/fotos/mesa-romana-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,80m",
+    "precio": 510600,
+    "ficha": "Alto: 0,80m - Profundidad: 0,90m"
+   },
+   {
+    "medida": "2,00m",
+    "precio": 570400,
+    "ficha": "Alto: 0,80m - Profundidad: 1,00m"
+   },
+   {
+    "medida": "2,20m",
+    "precio": 591100,
+    "ficha": "Alto: 0,80m - Profundidad: 1,00m"
+   }
+  ]
+ },
+ {
+  "slug": "mesa-ratona-varillada-en-crudo",
+  "nombre": "Mesa Ratona Varillada en crudo",
+  "categoria": "Mesas",
+  "subcategoria": "Mesas ratonas",
+  "medidas": null,
+  "precio": 82800,
+  "foto": "/fotos/mesa-ratona-varillada-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "0,80m",
+    "precio": 82800,
+    "ficha": "Alto: 0,45m - Profundidad: 0,60m"
+   },
+   {
+    "medida": "1,00m",
+    "precio": 94300,
+    "ficha": "Alto: 0,45m - Profundidad: 0,60m"
+   },
+   {
+    "medida": "1,20m",
+    "precio": 98900,
+    "ficha": "Alto: 0,45m - Profundidad: 0,60m"
+   }
+  ]
+ },
+ {
+  "slug": "mesa-ratona-redonda-varillada-en-crudo",
+  "nombre": "Mesa Ratona Redonda Varillada en crudo",
+  "categoria": "Mesas",
+  "subcategoria": "Mesas ratonas",
+  "medidas": null,
+  "precio": 57500,
+  "foto": "/fotos/mesa-ratona-redonda-varillada-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "0,50m (0,40m Alto)",
+    "precio": 57500,
+    "ficha": "Alto: 0,40m - Profundidad: Redonda"
+   },
+   {
+    "medida": "0,60m (0,49m Alto)",
+    "precio": 62100,
+    "ficha": "Alto: 0,49m - Profundidad: Redonda"
+   }
+  ]
+ },
+ {
+  "slug": "mesa-ratona-vintage-en-crudo",
+  "nombre": "Mesa Ratona Vintage en crudo",
+  "categoria": "Mesas",
+  "subcategoria": "Mesas ratonas",
+  "medidas": null,
+  "precio": 41400,
+  "foto": "/fotos/mesa-ratona-vintage-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "0,40m",
+    "precio": 41400,
+    "ficha": null
+   },
+   {
+    "medida": "0,50m",
+    "precio": 46000,
+    "ficha": null
+   },
+   {
+    "medida": "0,60m",
+    "precio": 50600,
+    "ficha": null
+   }
+  ]
+ },
+ {
+  "slug": "mesa-ratona-capsula-en-crudo",
+  "nombre": "Mesa Ratona Cápsula en crudo",
+  "categoria": "Mesas",
+  "subcategoria": "Mesas ratonas",
+  "medidas": "0,60m",
+  "precio": 64400,
+  "foto": "/fotos/mesa-ratona-capsula-en-crudo.jpg",
+  "crudo": true
+ },
+ {
+  "slug": "mesa-ratona-capsula-bombe-en-crudo",
+  "nombre": "Mesa Ratona Cápsula Bombé en crudo",
+  "categoria": "Mesas",
+  "subcategoria": "Mesas ratonas",
+  "medidas": "1,00m",
+  "precio": 85100,
+  "foto": "/fotos/mesa-ratona-capsula-bombe-en-crudo.jpg",
+  "crudo": true,
+  "ficha": "Alto: 0,38m - Profundidad: 0,50m"
+ },
+ {
+  "slug": "mesa-ratona-gota-en-crudo",
+  "nombre": "Mesa Ratona Gota en crudo",
+  "categoria": "Mesas",
+  "subcategoria": "Mesas ratonas",
+  "medidas": null,
+  "precio": 59800,
+  "foto": "/fotos/mesa-ratona-gota-en-crudo.jpg",
+  "crudo": true
+ },
+ {
+  "slug": "mesa-ratona-ovalada-en-crudo",
+  "nombre": "Mesa Ratona Ovalada en crudo",
+  "categoria": "Mesas",
+  "subcategoria": "Mesas ratonas",
+  "medidas": null,
+  "precio": 59800,
+  "foto": "/fotos/mesa-ratona-ovalada-en-crudo.jpg",
+  "crudo": true
+ },
+ {
+  "slug": "mesa-ratona-boomerang-en-crudo",
+  "nombre": "Mesa Ratona Boomerang en crudo",
+  "categoria": "Mesas",
+  "subcategoria": "Mesas ratonas",
+  "medidas": null,
+  "precio": 59800,
+  "foto": "/fotos/mesa-ratona-boomerang-en-crudo.jpg",
+  "crudo": true
  },
  {
   "slug": "biblioteca-con-x",
@@ -1161,6 +1673,136 @@
   "foto": null
  },
  {
+  "slug": "cristalero-nordico-en-crudo",
+  "nombre": "Cristalero Nórdico en crudo",
+  "categoria": "Muebles de cocina",
+  "subcategoria": "Cristaleros y vitrinas",
+  "medidas": null,
+  "precio": 121900,
+  "foto": "/fotos/cristalero-nordico-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "0,90m (Bajo)",
+    "precio": 121900,
+    "ficha": "Alto: 0,90m - Profundidad: 0,35m | Puertas: 2"
+   },
+   {
+    "medida": "1,50m (Mediano)",
+    "precio": 193200,
+    "ficha": "Alto: 1,50m - Profundidad: 0,35m | Puertas: 2"
+   },
+   {
+    "medida": "1,80m (Alto)",
+    "precio": 236900,
+    "ficha": "Alto: 1,80m - Profundidad: 0,35m | Puertas: 2"
+   }
+  ]
+ },
+ {
+  "slug": "cristalero-varillado-en-crudo",
+  "nombre": "Cristalero Varillado en crudo",
+  "categoria": "Muebles de cocina",
+  "subcategoria": "Cristaleros y vitrinas",
+  "medidas": null,
+  "precio": 128800,
+  "foto": "/fotos/cristalero-varillado-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "0,90m (Bajo)",
+    "precio": 128800,
+    "ficha": "Alto: 0,90m - Profundidad: 0,35m | Puertas: 2"
+   },
+   {
+    "medida": "1,50m (Mediano)",
+    "precio": 204700,
+    "ficha": "Alto: 1,50m - Profundidad: 0,35m | Puertas: 2"
+   },
+   {
+    "medida": "1,80m (Alto)",
+    "precio": 236900,
+    "ficha": "Alto: 1,80m - Profundidad: 0,35m | Puertas: 2"
+   }
+  ]
+ },
+ {
+  "slug": "cristalero-arpillera-en-crudo",
+  "nombre": "Cristalero Arpillera en crudo",
+  "categoria": "Muebles de cocina",
+  "subcategoria": "Cristaleros y vitrinas",
+  "medidas": null,
+  "precio": 138000,
+  "foto": "/fotos/cristalero-arpillera-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "Bajo",
+    "precio": 138000,
+    "ficha": null
+   },
+   {
+    "medida": "Mediano",
+    "precio": 220800,
+    "ficha": null
+   }
+  ]
+ },
+ {
+  "slug": "cristalero-provenzal-en-crudo",
+  "nombre": "Cristalero Provenzal en crudo",
+  "categoria": "Muebles de cocina",
+  "subcategoria": "Cristaleros y vitrinas",
+  "medidas": null,
+  "precio": 236900,
+  "foto": "/fotos/cristalero-provenzal-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "0,60m",
+    "precio": 236900,
+    "ficha": "Alto: 1,80m - Profundidad: 0,35m | Puertas: 2 | Cajones: 2"
+   },
+   {
+    "medida": "0,80m",
+    "precio": 264500,
+    "ficha": "Alto: 1,80m - Profundidad: 0,35m | Puertas: 2 | Cajones: 2"
+   },
+   {
+    "medida": "1,20m",
+    "precio": 358800,
+    "ficha": "Alto: 1,80m - Profundidad: 0,35m | Puertas: 3 | Cajones: 3"
+   }
+  ]
+ },
+ {
+  "slug": "vitrina-provenzal-en-crudo",
+  "nombre": "Vitrina Provenzal en crudo",
+  "categoria": "Muebles de cocina",
+  "subcategoria": "Cristaleros y vitrinas",
+  "medidas": null,
+  "precio": 236900,
+  "foto": "/fotos/vitrina-provenzal-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "0,60m",
+    "precio": 236900,
+    "ficha": "Alto: 1,80m - Profundidad: 0,35m | Puertas: 2 - Cajones: 2"
+   },
+   {
+    "medida": "0,80m",
+    "precio": 264500,
+    "ficha": "Alto: 1,80m - Profundidad: 0,35m | Puertas: 2 - Cajones: 2"
+   },
+   {
+    "medida": "1,20m",
+    "precio": 358800,
+    "ficha": "Alto: 1,80m - Profundidad: 0,35m | Puertas: 3 - Cajones: 2"
+   }
+  ]
+ },
+ {
   "slug": "despensero-americano",
   "nombre": "Despensero Americano",
   "categoria": "Alacenas y bajo mesadas",
@@ -1359,6 +2001,80 @@
   "foto": "/fotos/vestidor-box-chico.jpg"
  },
  {
+  "slug": "ropero-en-crudo",
+  "nombre": "Ropero en crudo",
+  "categoria": "Roperos y vestidores",
+  "subcategoria": "Roperos y vestidores",
+  "medidas": null,
+  "precio": 220800,
+  "foto": "/fotos/ropero-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "0,40m",
+    "precio": 220800,
+    "ficha": "Alto: 1,80m - Profundidad: 0,55m | Puertas: 1 - Cajones: 1"
+   },
+   {
+    "medida": "0,80m",
+    "precio": 239200,
+    "ficha": "Alto: 1,80m - Profundidad: 0,55m | Puertas: 2 - Cajones: 3"
+   },
+   {
+    "medida": "1,20m",
+    "precio": 427800,
+    "ficha": "Alto: 1,80m - Profundidad: 0,55m | Puertas: 4 - Cajones: 4"
+   },
+   {
+    "medida": "1,60m",
+    "precio": 607200,
+    "ficha": "Alto: 1,80m - Profundidad: 0,55m | Puertas: 6 - Cajones: 5"
+   },
+   {
+    "medida": "2,00m",
+    "precio": 673900,
+    "ficha": "Alto: 1,80m - Profundidad: 0,55m | Puertas: 6 - Cajones: 7"
+   }
+  ]
+ },
+ {
+  "slug": "alzada-para-ropero-en-crudo",
+  "nombre": "Alzada para Ropero en crudo",
+  "categoria": "Roperos y vestidores",
+  "subcategoria": "Roperos y vestidores",
+  "medidas": null,
+  "precio": 108100,
+  "foto": "/fotos/alzada-para-ropero-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "0,40m",
+    "precio": 108100,
+    "ficha": "Profundidad: 0,55m | Puertas: 1"
+   },
+   {
+    "medida": "0,80m",
+    "precio": 126500,
+    "ficha": "Profundidad: 0,55m | Puertas: 2"
+   },
+   {
+    "medida": "1,20m",
+    "precio": 142600,
+    "ficha": "Profundidad: 0,55m | Puertas: 3"
+   },
+   {
+    "medida": "1,60m",
+    "precio": 234600,
+    "ficha": "Profundidad: 0,55m | Puertas: 4"
+   },
+   {
+    "medida": "2,00m",
+    "precio": 269100,
+    "ficha": "Profundidad: 0,55m | Puertas: 5"
+   }
+  ]
+ },
+ {
   "slug": "mesa-de-luz-campo-alta",
   "nombre": "Mesa de luz campo alta",
   "categoria": "Dormitorio",
@@ -1521,6 +2237,201 @@
   "foto": "/fotos/respaldo-varillado.jpg"
  },
  {
+  "slug": "mesa-de-luz-nordica-en-crudo",
+  "nombre": "Mesa de Luz Nórdica en crudo",
+  "categoria": "Dormitorio",
+  "subcategoria": "Mesas de luz",
+  "medidas": null,
+  "precio": 78200,
+  "foto": "/fotos/mesa-de-luz-nordica-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "0,40m (1 Cajón)",
+    "precio": 78200,
+    "ficha": "Alto: 0,70m - Profundidad: 0,35m | Cajones: 1"
+   },
+   {
+    "medida": "0,50m (2 Cajones)",
+    "precio": 110400,
+    "ficha": "Alto: 0,70m - Profundidad: 0,35m | Cajones: 2"
+   }
+  ]
+ },
+ {
+  "slug": "mesa-de-luz-provenzal-en-crudo",
+  "nombre": "Mesa de Luz Provenzal en crudo",
+  "categoria": "Dormitorio",
+  "subcategoria": "Mesas de luz",
+  "medidas": "0,45m",
+  "precio": 110400,
+  "foto": "/fotos/mesa-de-luz-provenzal-en-crudo.jpg",
+  "crudo": true,
+  "ficha": "Alto: 0,70m - Profundidad: 0,35m | Cajones: 3"
+ },
+ {
+  "slug": "mesa-de-luz-arpillera-en-crudo",
+  "nombre": "Mesa de Luz Arpillera en crudo",
+  "categoria": "Dormitorio",
+  "subcategoria": "Mesas de luz",
+  "medidas": "0,40m",
+  "precio": 87400,
+  "foto": "/fotos/mesa-de-luz-arpillera-en-crudo.jpg",
+  "crudo": true,
+  "ficha": "Alto: 0,70m - Profundidad: 0,35m | Cajones: 1"
+ },
+ {
+  "slug": "mesa-de-luz-varillada-en-crudo",
+  "nombre": "Mesa de Luz Varillada en crudo",
+  "categoria": "Dormitorio",
+  "subcategoria": "Mesas de luz",
+  "medidas": "0,40m",
+  "precio": 82800,
+  "foto": "/fotos/mesa-de-luz-varillada-en-crudo.jpg",
+  "crudo": true,
+  "ficha": "Alto: 0,60m - Profundidad: 0,30m | Cajones: 1"
+ },
+ {
+  "slug": "mesa-de-luz-capsula-en-crudo",
+  "nombre": "Mesa de Luz Cápsula en crudo",
+  "categoria": "Dormitorio",
+  "subcategoria": "Mesas de luz",
+  "medidas": "0,40m",
+  "precio": 50600,
+  "foto": "/fotos/mesa-de-luz-capsula-en-crudo.jpg",
+  "crudo": true,
+  "ficha": "Alto: 0,68m - Profundidad: 0,30m"
+ },
+ {
+  "slug": "mesa-de-luz-capsula-bombe-en-crudo",
+  "nombre": "Mesa de Luz Cápsula Bombé en crudo",
+  "categoria": "Dormitorio",
+  "subcategoria": "Mesas de luz",
+  "medidas": "0,40m",
+  "precio": 50600,
+  "foto": "/fotos/mesa-de-luz-capsula-bombe-en-crudo.jpg",
+  "crudo": true,
+  "ficha": "Alto: 0,65m - Profundidad: 0,30m"
+ },
+ {
+  "slug": "cama-cruz-en-crudo",
+  "nombre": "Cama Cruz en crudo",
+  "categoria": "Dormitorio",
+  "subcategoria": "Camas y respaldos",
+  "medidas": null,
+  "precio": 190900,
+  "foto": "/fotos/cama-cruz-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1 Plaza",
+    "precio": 190900,
+    "ficha": null
+   },
+   {
+    "medida": "2 Plazas",
+    "precio": 230000,
+    "ficha": null
+   },
+   {
+    "medida": "Superpuesta",
+    "precio": 342700,
+    "ficha": null
+   }
+  ]
+ },
+ {
+  "slug": "cama-americana-nido-en-crudo",
+  "nombre": "Cama Americana Nido en crudo",
+  "categoria": "Dormitorio",
+  "subcategoria": "Camas y respaldos",
+  "medidas": "Nido",
+  "precio": 276000,
+  "foto": "/fotos/cama-americana-nido-en-crudo.jpg",
+  "crudo": true
+ },
+ {
+  "slug": "box-en-crudo",
+  "nombre": "Box en crudo",
+  "categoria": "Dormitorio",
+  "subcategoria": "Camas y respaldos",
+  "medidas": null,
+  "precio": 243800,
+  "foto": "/fotos/box-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "0,80m",
+    "precio": 243800,
+    "ficha": "Alto: 0,27m - Profundidad: 1,95m | Cajones: 3"
+   },
+   {
+    "medida": "1,00m",
+    "precio": 287500,
+    "ficha": "Alto: 0,27m - Profundidad: 1,95m | Cajones: 3"
+   },
+   {
+    "medida": "1,40m",
+    "precio": 409400,
+    "ficha": "Alto: 0,27m - Profundidad: 1,95m | Cajones: 6"
+   },
+   {
+    "medida": "1,60m",
+    "precio": 409400,
+    "ficha": "Alto: 0,27m - Profundidad: 1,95m | Cajones: 6"
+   }
+  ]
+ },
+ {
+  "slug": "respaldo-varillado-en-crudo",
+  "nombre": "Respaldo Varillado en crudo",
+  "categoria": "Dormitorio",
+  "subcategoria": "Camas y respaldos",
+  "medidas": null,
+  "precio": 78200,
+  "foto": "/fotos/respaldo-varillado-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,00m",
+    "precio": 78200,
+    "ficha": null
+   },
+   {
+    "medida": "1,60m",
+    "precio": 101200,
+    "ficha": null
+   },
+   {
+    "medida": "2,00m",
+    "precio": 184000,
+    "ficha": null
+   }
+  ]
+ },
+ {
+  "slug": "respaldo-de-cama-en-crudo",
+  "nombre": "Respaldo de cama en crudo",
+  "categoria": "Dormitorio",
+  "subcategoria": "Camas y respaldos",
+  "medidas": null,
+  "precio": 98900,
+  "foto": "/fotos/respaldo-de-cama-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,00m",
+    "precio": 98900,
+    "ficha": null
+   },
+   {
+    "medida": "1,60m",
+    "precio": 124200,
+    "ficha": null
+   }
+  ]
+ },
+ {
   "slug": "chifonier-campo",
   "nombre": "Chifonier Campo",
   "categoria": "Bahiuts y cómodas",
@@ -1591,6 +2502,189 @@
   "medidas": "1,20 x 0,40 x 0,80 m",
   "precio": 580000,
   "foto": "/fotos/tocador-maquillador.jpg"
+ },
+ {
+  "slug": "comoda-nordica-en-crudo",
+  "nombre": "Cómoda Nórdica en crudo",
+  "categoria": "Bahiuts y cómodas",
+  "subcategoria": "Cómodas",
+  "medidas": null,
+  "precio": 294400,
+  "foto": "/fotos/comoda-nordica-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "4 Cajones (1,20m Ancho)",
+    "precio": 294400,
+    "ficha": "Alto: 0,80m - Profundidad: 0,40m | Cajones: 4"
+   },
+   {
+    "medida": "6 Cajones (1,20m Ancho)",
+    "precio": 317400,
+    "ficha": "Alto: 0,80m - Profundidad: 0,40m | Cajones: 6"
+   }
+  ]
+ },
+ {
+  "slug": "comoda-provenzal-en-crudo",
+  "nombre": "Cómoda Provenzal en crudo",
+  "categoria": "Bahiuts y cómodas",
+  "subcategoria": "Cómodas",
+  "medidas": "1,20m Ancho",
+  "precio": 292100,
+  "foto": "/fotos/comoda-provenzal-en-crudo.jpg",
+  "crudo": true,
+  "ficha": "Alto: 0,90m - Profundidad: 0,40m | Cajones: 7"
+ },
+ {
+  "slug": "comoda-de-9-cajones-en-crudo",
+  "nombre": "Cómoda de 9 Cajones en crudo",
+  "categoria": "Bahiuts y cómodas",
+  "subcategoria": "Cómodas",
+  "medidas": "1,20m Ancho",
+  "precio": 289800,
+  "foto": "/fotos/comoda-de-9-cajones-en-crudo.jpg",
+  "crudo": true,
+  "ficha": "Alto: 0,90m - Profundidad: 0,42m | Cajones: 9"
+ },
+ {
+  "slug": "bahiut-clasico-en-crudo",
+  "nombre": "Bahiut Clásico en crudo",
+  "categoria": "Bahiuts y cómodas",
+  "subcategoria": "Bahiuts",
+  "medidas": null,
+  "precio": 248400,
+  "foto": "/fotos/bahiut-clasico-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,20m",
+    "precio": 248400,
+    "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 3 - Cajones: 3"
+   },
+   {
+    "medida": "1,40m",
+    "precio": 271400,
+    "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 3 - Cajones: 3"
+   },
+   {
+    "medida": "1,60m",
+    "precio": 296700,
+    "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 4 - Cajones: 4"
+   },
+   {
+    "medida": "1,80m",
+    "precio": 340400,
+    "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 4 - Cajones: 4"
+   }
+  ]
+ },
+ {
+  "slug": "bahiut-varillado-en-crudo",
+  "nombre": "Bahiut Varillado en crudo",
+  "categoria": "Bahiuts y cómodas",
+  "subcategoria": "Bahiuts",
+  "medidas": null,
+  "precio": 266800,
+  "foto": "/fotos/bahiut-varillado-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,20m",
+    "precio": 266800,
+    "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 3"
+   },
+   {
+    "medida": "1,40m",
+    "precio": 294400,
+    "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 3"
+   },
+   {
+    "medida": "1,60m",
+    "precio": 333500,
+    "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 4"
+   },
+   {
+    "medida": "1,80m",
+    "precio": 363400,
+    "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 4"
+   }
+  ]
+ },
+ {
+  "slug": "bahiut-varillado-con-cajones-en-crudo",
+  "nombre": "Bahiut Varillado con Cajones en crudo",
+  "categoria": "Bahiuts y cómodas",
+  "subcategoria": "Bahiuts",
+  "medidas": "1,40m",
+  "precio": 262200,
+  "foto": "/fotos/bahiut-varillado-con-cajones-en-crudo.jpg",
+  "crudo": true,
+  "ficha": "Alto: 0,90m - Profundidad: 0,40m | Puertas: 2 - Cajones: 2"
+ },
+ {
+  "slug": "bahiut-provenzal-en-crudo",
+  "nombre": "Bahiut Provenzal en crudo",
+  "categoria": "Bahiuts y cómodas",
+  "subcategoria": "Bahiuts",
+  "medidas": null,
+  "precio": 264500,
+  "foto": "/fotos/bahiut-provenzal-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,20m",
+    "precio": 264500,
+    "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 3 - Cajones: 3"
+   },
+   {
+    "medida": "1,40m",
+    "precio": 296700,
+    "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 3 - Cajones: 3"
+   },
+   {
+    "medida": "1,60m",
+    "precio": 335800,
+    "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 4 - Cajones: 4"
+   },
+   {
+    "medida": "1,80m",
+    "precio": 363400,
+    "ficha": "Alto: 0,80m - Profundidad: 0,40m | Puertas: 4 - Cajones: 4"
+   }
+  ]
+ },
+ {
+  "slug": "bahiut-imperial-en-crudo",
+  "nombre": "Bahiut Imperial en crudo",
+  "categoria": "Bahiuts y cómodas",
+  "subcategoria": "Bahiuts",
+  "medidas": null,
+  "precio": 301300,
+  "foto": "/fotos/bahiut-imperial-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "1,20m",
+    "precio": 301300,
+    "ficha": "Alto: 0,90m - Profundidad: 0,40m | Puertas: 3 - Cajones: 3"
+   },
+   {
+    "medida": "1,40m",
+    "precio": 333960,
+    "ficha": "Alto: 0,90m - Profundidad: 0,40m | Puertas: 3 - Cajones: 3"
+   },
+   {
+    "medida": "1,60m",
+    "precio": 367080,
+    "ficha": "Alto: 0,90m - Profundidad: 0,40m | Puertas: 4 - Cajones: 4"
+   },
+   {
+    "medida": "1,80m",
+    "precio": 397440,
+    "ficha": "Alto: 0,90m - Profundidad: 0,40m | Puertas: 4 - Cajones: 4"
+   }
+  ]
  },
  {
   "slug": "escritorio-industrial",
@@ -1744,6 +2838,176 @@
   "medidas": "0,85 x 0,45 x 0,70 m",
   "precio": 280000,
   "foto": "/fotos/zapatero-botinero.jpg"
+ },
+ {
+  "slug": "biblioteca-varillada-en-crudo",
+  "nombre": "Biblioteca Varillada en crudo",
+  "categoria": "Muebles de decoración",
+  "subcategoria": "Bibliotecas",
+  "medidas": null,
+  "precio": 110400,
+  "foto": "/fotos/biblioteca-varillada-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "0,40m",
+    "precio": 110400,
+    "ficha": "Alto: 1,80m - Profundidad: 0,30m"
+   },
+   {
+    "medida": "0,60m",
+    "precio": 124200,
+    "ficha": "Alto: 1,80m - Profundidad: 0,30m"
+   },
+   {
+    "medida": "0,80m",
+    "precio": 138000,
+    "ficha": "Alto: 1,80m - Profundidad: 0,30m"
+   },
+   {
+    "medida": "1,00m",
+    "precio": 156400,
+    "ficha": "Alto: 1,80m - Profundidad: 0,30m"
+   },
+   {
+    "medida": "1,20m",
+    "precio": 177100,
+    "ficha": "Alto: 1,80m - Profundidad: 0,30m"
+   }
+  ]
+ },
+ {
+  "slug": "biblioteca-asia-lisa-en-crudo",
+  "nombre": "Biblioteca Asia Lisa en crudo",
+  "categoria": "Muebles de decoración",
+  "subcategoria": "Bibliotecas",
+  "medidas": null,
+  "precio": 133400,
+  "foto": "/fotos/biblioteca-asia-lisa-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "0,40m",
+    "precio": 133400,
+    "ficha": "Alto: 1,80m - Profundidad: 0,32m"
+   },
+   {
+    "medida": "0,60m",
+    "precio": 147200,
+    "ficha": "Alto: 1,80m - Profundidad: 0,32m"
+   },
+   {
+    "medida": "0,80m",
+    "precio": 174800,
+    "ficha": "Alto: 1,80m - Profundidad: 0,32m"
+   },
+   {
+    "medida": "1,00m",
+    "precio": 216200,
+    "ficha": "Alto: 1,80m - Profundidad: 0,32m"
+   },
+   {
+    "medida": "1,20m",
+    "precio": 243800,
+    "ficha": "Alto: 1,80m - Profundidad: 0,32m"
+   }
+  ]
+ },
+ {
+  "slug": "biblioteca-asia-repartida-en-crudo",
+  "nombre": "Biblioteca Asia Repartida en crudo",
+  "categoria": "Muebles de decoración",
+  "subcategoria": "Bibliotecas",
+  "medidas": null,
+  "precio": 184000,
+  "foto": "/fotos/biblioteca-asia-repartida-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "0,80m",
+    "precio": 184000,
+    "ficha": "Alto: 1,80m - Profundidad: 0,32m"
+   },
+   {
+    "medida": "1,00m",
+    "precio": 227700,
+    "ficha": "Alto: 1,80m - Profundidad: 0,32m"
+   },
+   {
+    "medida": "1,20m",
+    "precio": 250700,
+    "ficha": "Alto: 1,80m - Profundidad: 0,32m"
+   }
+  ]
+ },
+ {
+  "slug": "biblioteca-nordica-en-crudo",
+  "nombre": "Biblioteca Nórdica en crudo",
+  "categoria": "Muebles de decoración",
+  "subcategoria": "Bibliotecas",
+  "medidas": null,
+  "precio": 101200,
+  "foto": "/fotos/biblioteca-nordica-en-crudo.jpg",
+  "crudo": true,
+  "variantes": [
+   {
+    "medida": "0,40m",
+    "precio": 101200,
+    "ficha": "Alto: 1,80m - Profundidad: 0,30m"
+   },
+   {
+    "medida": "0,60m",
+    "precio": 119600,
+    "ficha": "Alto: 1,80m - Profundidad: 0,30m"
+   },
+   {
+    "medida": "0,80m",
+    "precio": 133400,
+    "ficha": "Alto: 1,80m - Profundidad: 0,30m"
+   },
+   {
+    "medida": "1,00m",
+    "precio": 151800,
+    "ficha": "Alto: 1,80m - Profundidad: 0,30m"
+   },
+   {
+    "medida": "1,20m",
+    "precio": 158700,
+    "ficha": "Alto: 1,80m - Profundidad: 0,30m"
+   }
+  ]
+ },
+ {
+  "slug": "biblioteca-varillada-baja-en-crudo",
+  "nombre": "Biblioteca Varillada Baja en crudo",
+  "categoria": "Muebles de decoración",
+  "subcategoria": "Bibliotecas",
+  "medidas": "0,80m",
+  "precio": 108100,
+  "foto": "/fotos/biblioteca-varillada-baja-en-crudo.jpg",
+  "crudo": true,
+  "ficha": "Alto: 1,00m - Profundidad: 0,35m"
+ },
+ {
+  "slug": "biblioteca-nordica-con-puertas-varilladas-en-crudo",
+  "nombre": "Biblioteca Nórdica con puertas varilladas en crudo",
+  "categoria": "Muebles de decoración",
+  "subcategoria": "Bibliotecas",
+  "medidas": "0,80m",
+  "precio": 142600,
+  "foto": "/fotos/biblioteca-nordica-con-puertas-varilladas-en-crudo.jpg",
+  "crudo": true,
+  "ficha": "Alto: 1,80m - Profundidad: 0,32m | Puertas: 2"
+ },
+ {
+  "slug": "biblioteca-bombe-en-crudo",
+  "nombre": "Biblioteca Bombé en crudo",
+  "categoria": "Muebles de decoración",
+  "subcategoria": "Bibliotecas",
+  "medidas": null,
+  "precio": null,
+  "foto": "/fotos/biblioteca-bombe-en-crudo.jpg",
+  "crudo": true
  },
  {
   "slug": "silla-yute-2",
@@ -1924,6 +3188,50 @@
   "medidas": "",
   "precio": 110000,
   "foto": "/fotos/banco-sin-respaldo.jpg"
+ },
+ {
+  "slug": "silla-hindu-maciza-en-crudo",
+  "nombre": "Silla Hindú Maciza en crudo",
+  "categoria": "Sillas y banquetas",
+  "subcategoria": "Sillas",
+  "medidas": null,
+  "precio": 39100,
+  "foto": "/fotos/silla-hindu-maciza-en-crudo.jpg",
+  "crudo": true,
+  "ficha": "Alto: 0,98m - Profundidad: 0,45m"
+ },
+ {
+  "slug": "silla-6-fajas-en-crudo",
+  "nombre": "Silla 6 Fajas en crudo",
+  "categoria": "Sillas y banquetas",
+  "subcategoria": "Sillas",
+  "medidas": null,
+  "precio": 41400,
+  "foto": "/fotos/silla-6-fajas-en-crudo.jpg",
+  "crudo": true,
+  "ficha": "Alto: 0,98m - Profundidad: 0,45m"
+ },
+ {
+  "slug": "silla-economica-en-crudo",
+  "nombre": "Silla Económica en crudo",
+  "categoria": "Sillas y banquetas",
+  "subcategoria": "Sillas",
+  "medidas": null,
+  "precio": 29900,
+  "foto": "/fotos/silla-economica-en-crudo.jpg",
+  "crudo": true,
+  "ficha": "Alto: 0,95m - Profundidad: 0,45m"
+ },
+ {
+  "slug": "silla-sofia-en-crudo",
+  "nombre": "Silla Sofía en crudo",
+  "categoria": "Sillas y banquetas",
+  "subcategoria": "Sillas",
+  "medidas": null,
+  "precio": 32200,
+  "foto": "/fotos/silla-sofia-en-crudo.jpg",
+  "crudo": true,
+  "ficha": "Alto: 0,97m - Profundidad: 0,45m"
  },
  {
   "slug": "silla-mar-del-plata",

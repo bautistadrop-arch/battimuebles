@@ -13,7 +13,7 @@ const bySlug = Object.fromEntries(products.map(p => [p.slug, p]));
 
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const money = v => '$' + new Intl.NumberFormat('es-AR', { maximumFractionDigits: 0 }).format(v);
-const price = p => p.precio == null ? 'Consultar precio' : money(p.precio);
+const price = p => p.precio == null ? 'Consultar precio' : (p.variantes?.length > 1 ? 'Desde ' : '') + money(p.precio);
 const whatsapp = (msg = site.whatsappDefault) => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(msg)}`;
 const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
@@ -33,8 +33,8 @@ const productImage = (p, eager = false) => p.foto
 
 function productCard(p, novelty = false) {
   return `<article class="product-card" data-slug="${p.slug}" data-c="${esc(p.categoria)}" data-s="${esc(p.subcategoria)}" data-n="${esc(normalize(p.nombre))}" data-p="${p.precio ?? ''}">
-<a class="product-image-link" href="/producto/${p.slug}/">${productImage(p)}${novelty ? '<span class="badge">Novedad</span>' : ''}<span class="view-product">Ver producto ${icon('arrowRight', 16)}</span></a>
-<div class="product-card-bottom"><div><span class="eyebrow">${esc(p.subcategoria)}</span><a href="/producto/${p.slug}/"><h3>${esc(p.nombre)}</h3></a><p>${price(p)}</p></div><button class="add-small" data-add="${p.slug}" aria-label="Agregar ${esc(p.nombre)} al carrito">${icon('plus', 20)}</button></div></article>`;
+<a class="product-image-link" href="/producto/${p.slug}/">${productImage(p)}${novelty ? '<span class="badge">Novedad</span>' : p.crudo ? '<span class="badge badge-raw">En crudo</span>' : ''}<span class="view-product">Ver producto ${icon('arrowRight', 16)}</span></a>
+<div class="product-card-bottom"><div><span class="eyebrow">${esc(p.subcategoria)}</span><a href="/producto/${p.slug}/"><h3>${esc(p.nombre)}</h3></a><p>${price(p)}</p></div>${p.variantes ? `<a class="add-small" href="/producto/${p.slug}/" aria-label="Elegir medida de ${esc(p.nombre)}">${icon('plus', 20)}</a>` : `<button class="add-small" data-add="${p.slug}" aria-label="Agregar ${esc(p.nombre)} al carrito">${icon('plus', 20)}</button>`}</div></article>`;
 }
 
 const nav = [['Inicio', '/'], ['Catálogo', '/catalogo/'], ['Muebles a medida', '/muebles-a-medida/'], ['Quiénes somos', '/quienes-somos/'], ['Contacto', '/contacto/']];
@@ -156,16 +156,22 @@ const storeLd = {
 // ---------- Productos ----------
 for (const p of products) {
   const related = products.filter(x => x.subcategoria === p.subcategoria && x.slug !== p.slug).slice(0, 4);
-  const msg = `¡Hola, BATTI! Quiero consultar por ${p.nombre}${p.medidas ? ' (' + p.medidas + ')' : ''}. ${p.precio == null ? '¿Me pasan el precio?' : 'Precio del catálogo: ' + price(p) + '.'} Me interesa 1 unidad.`;
-  const desc = `${p.nombre}, parte de nuestra selección de ${p.subcategoria.toLocaleLowerCase('es-AR')}. Una propuesta para renovar tu espacio y darle tu estilo. Consultanos por disponibilidad y opciones antes de comprar.`;
+  const v0 = p.variantes?.[0];
+  const unit = v0 ? { medidas: v0.medida, precio: v0.precio } : p;
+  const msg = `¡Hola, BATTI! Quiero consultar por ${p.nombre}${unit.medidas ? ' (' + unit.medidas + ')' : ''}. ${unit.precio == null ? '¿Me pasan el precio?' : 'Precio del catálogo: ' + money(unit.precio) + '.'} Me interesa 1 unidad.`;
+  const desc = p.crudo
+    ? `${p.nombre.replace(/ en crudo$/, '')} de pino macizo, en crudo: viene sin pintar ni lustrar, listo para que lo termines a tu gusto o lo disfrutes al natural. Consultanos por disponibilidad antes de comprar.`
+    : `${p.nombre}, parte de nuestra selección de ${p.subcategoria.toLocaleLowerCase('es-AR')}. Una propuesta para renovar tu espacio y darle tu estilo. Consultanos por disponibilidad y opciones antes de comprar.`;
+  const ficha = v0 ? v0.ficha : p.ficha;
+  const variants = p.variantes ? `<div class="variant-picker"><label>Elegí la medida</label><div class="variant-options" role="radiogroup" aria-label="Medida">${p.variantes.map((v, i) => `<button type="button" role="radio" aria-checked="${i ? 'false' : 'true'}" class="variant${i ? '' : ' selected'}" data-variant="${i}" data-medida="${esc(v.medida)}" data-precio="${v.precio ?? ''}" data-ficha="${esc(v.ficha || '')}">${esc(v.medida)}</button>`).join('')}</div></div>` : '';
   const body = `<div class="container breadcrumb"><a href="/">Inicio</a><span>/</span><a href="/catalogo/?categoria=${encodeURIComponent(p.categoria)}">${esc(p.categoria)}</a><span>/</span><span>${esc(p.nombre)}</span></div>
-<section class="container product-detail" data-product="${p.slug}"><div class="detail-image">${productImage(p, true)}</div><div class="detail-info"><span class="eyebrow">${esc(p.categoria)} · ${esc(p.subcategoria)}</span><h1>${esc(p.nombre)}</h1><p class="detail-price">${price(p)}</p><p class="detail-description">${esc(desc)}</p>${p.medidas ? `<p class="measurements">${icon('ruler', 21)}<span><strong>Medidas</strong>${esc(p.medidas)}</span></p>` : ''}
-<div class="detail-buy"><label>Cantidad</label><div class="quantity"><button type="button" data-qty="-1" aria-label="Reducir cantidad">${icon('minus', 14)}</button><span data-qty-value>1</span><button type="button" data-qty="1" aria-label="Aumentar cantidad">${icon('plus', 14)}</button></div><button class="button full" data-add-detail="${p.slug}">${icon('bag', 19)}Agregar al carrito</button>${waLink('Consultar por WhatsApp', msg, 'button outline full')}</div>
+<section class="container product-detail" data-product="${p.slug}"><div class="detail-image">${productImage(p, true)}</div><div class="detail-info"><span class="eyebrow">${esc(p.categoria)} · ${esc(p.subcategoria)}</span><h1>${esc(p.nombre)}</h1><p class="detail-price" data-detail-price>${unit.precio == null ? 'Consultar precio' : money(unit.precio)}</p><p class="detail-description">${esc(desc)}</p>${variants}${unit.medidas || ficha ? `<p class="measurements">${icon('ruler', 21)}<span><strong>Medidas</strong><span data-detail-medida>${esc([unit.medidas, ficha].filter(Boolean).join(' · '))}</span></span></p>` : ''}
+<div class="detail-buy"><label>Cantidad</label><div class="quantity"><button type="button" data-qty="-1" aria-label="Reducir cantidad">${icon('minus', 14)}</button><span data-qty-value>1</span><button type="button" data-qty="1" aria-label="Aumentar cantidad">${icon('plus', 14)}</button></div><button class="button full" data-add-detail="${p.slug}"${v0 ? ' data-v="0"' : ''}>${icon('bag', 19)}Agregar al carrito</button>${waLink('Consultar por WhatsApp', msg, 'button outline full')}</div>
 <p class="detail-disclaimer">Precios y disponibilidad a confirmar al momento de la compra.</p><div class="detail-benefits"><span>${icon('truck', 19)} Envíos a todo el país</span><span>${icon('card', 19)} Transferencia, efectivo o tarjeta</span></div><a class="text-link" href="/envios-y-pagos/">Información de envíos y pagos ${icon('arrowRight', 15)}</a></div></section>
 ${related.length ? `<section class="section container"><span class="eyebrow">COMPLETÁ TU ESPACIO</span><h2>También te pueden gustar</h2><br><div class="product-grid home-products">${related.map(x => productCard(x)).join('')}</div></section>` : ''}`;
   const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.nombre, category: p.subcategoria, description: desc, brand: { '@type': 'Brand', name: 'BATTI MUEBLES' },
     ...(p.foto ? { image: SITE_URL + p.foto } : {}),
-    ...(p.precio != null ? { offers: { '@type': 'Offer', priceCurrency: 'ARS', price: p.precio, availability: 'https://schema.org/InStock', url: `${SITE_URL}/producto/${p.slug}/` } } : {}),
+    ...(p.precio != null ? { offers: { '@type': p.variantes ? 'AggregateOffer' : 'Offer', priceCurrency: 'ARS', ...(p.variantes ? { lowPrice: p.precio, highPrice: Math.max(...p.variantes.map(v => v.precio ?? 0)), offerCount: p.variantes.length } : { price: p.precio }), availability: 'https://schema.org/InStock', url: `${SITE_URL}/producto/${p.slug}/` } } : {}),
     ...(p.medidas ? { additionalProperty: { '@type': 'PropertyValue', name: 'Medidas', value: p.medidas } } : {}) };
   write(`producto/${p.slug}/index.html`, layout({ title: p.nombre, description: `${p.nombre} en BATTI MUEBLES. ${p.medidas ? 'Medidas: ' + p.medidas + '. ' : ''}${price(p)}. Consultá por WhatsApp y recibí en todo el país.`, path: `/producto/${p.slug}/`, image: p.foto || undefined, body, jsonld: ld }));
 }
@@ -216,7 +222,7 @@ ${related.length ? `<section class="section container"><span class="eyebrow">COM
 write('404.html', layout({ title: 'Página no encontrada', description: 'Esta página no existe.', path: '/404', noindex: true, body: `<div class="empty-results"><h1>No encontramos esta página</h1><p>Puede que el mueble ya no esté o que el link tenga un error.</p><a href="/catalogo/" class="button">Ver el catálogo</a></div>` }));
 
 // ---------- Datos, sitemap, robots y archivos estáticos ----------
-write('productos.json', JSON.stringify(products.map(({ slug, nombre, medidas, precio, foto }) => ({ slug, nombre, medidas, precio, foto }))));
+write('productos.json', JSON.stringify(products.map(({ slug, nombre, medidas, precio, foto, variantes }) => ({ slug, nombre, medidas, precio, foto, ...(variantes ? { variantes: variantes.map(({ medida, precio }) => ({ medida, precio })) } : {}) }))));
 const urls = ['/', '/catalogo/', '/muebles-a-medida/', '/quienes-somos/', '/contacto/', '/envios-y-pagos/', ...products.map(p => `/producto/${p.slug}/`)];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${SITE_URL}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /checkout/\nSitemap: ${SITE_URL}/sitemap.xml\n`);

@@ -22,8 +22,9 @@
   const read = () => { try { const v = JSON.parse(localStorage.getItem(KEY)); return Array.isArray(v) ? v.filter(i => i && i.slug && i.q > 0) : []; } catch { return []; } };
   let cart = read();
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch {} render(); };
-  const add = (slug, q = 1) => { const i = cart.find(x => x.slug === slug); i ? i.q = Math.min(99, i.q + q) : cart.push({ slug, q }); save(); };
-  const setQty = (slug, q) => { cart = q < 1 ? cart.filter(x => x.slug !== slug) : cart.map(x => x.slug === slug ? { ...x, q: Math.min(99, q) } : x); save(); };
+  const keyOf = x => x.v == null ? x.slug : `${x.slug}|${x.v}`;
+  const add = (slug, q = 1, v = null) => { const k = keyOf({ slug, v }); const i = cart.find(x => keyOf(x) === k); i ? i.q = Math.min(99, i.q + q) : cart.push(v == null ? { slug, q } : { slug, v, q }); save(); };
+  const setQty = (key, q) => { cart = q < 1 ? cart.filter(x => keyOf(x) !== key) : cart.map(x => keyOf(x) === key ? { ...x, q: Math.min(99, q) } : x); save(); };
   const units = () => cart.reduce((a, b) => a + b.q, 0);
   window.addEventListener('storage', e => { if (e.key === KEY) { cart = read(); render(); } });
 
@@ -35,8 +36,14 @@
 
   async function lines() {
     const db = await loadCatalog();
-    const items = cart.map(i => ({ p: db[i.slug], q: i.q })).filter(i => i.p);
-    if (items.length !== cart.length) { cart = cart.filter(i => db[i.slug]); try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch {} }
+    const resolve = i => {
+      const p = db[i.slug]; if (!p) return null;
+      if (i.v == null) return { ...p, key: i.slug, etiqueta: p.nombre };
+      const v = p.variantes?.[i.v]; if (!v) return null;
+      return { ...p, precio: v.precio, medidas: v.medida, key: keyOf(i), etiqueta: `${p.nombre} · ${v.medida}` };
+    };
+    const items = cart.map(i => ({ p: resolve(i), q: i.q })).filter(i => i.p);
+    if (items.length !== cart.length) { cart = cart.filter(i => resolve(i)); try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch {} }
     return items;
   }
 
@@ -52,7 +59,7 @@
     }
     const items = await lines();
     const { sum, pending } = totals(items);
-    body.innerHTML = `<div class="cart-items">${items.map(({ p, q }) => `<div class="cart-item"><a href="/producto/${p.slug}/">${photo(p)}</a><div><h3>${esc(p.nombre)}</h3><p>${p.precio == null ? 'Consultar precio' : money(p.precio)}</p><div class="quantity"><button data-set="${p.slug}" data-to="${q - 1}" aria-label="Reducir cantidad">${icon('minus', 13)}</button><span>${q}</span><button data-set="${p.slug}" data-to="${q + 1}" aria-label="Aumentar cantidad">${icon('plus', 13)}</button></div></div><button data-set="${p.slug}" data-to="0" aria-label="Quitar ${esc(p.nombre)}">${icon('trash', 17)}</button></div>`).join('')}</div>
+    body.innerHTML = `<div class="cart-items">${items.map(({ p, q }) => `<div class="cart-item"><a href="/producto/${p.slug}/">${photo(p)}</a><div><h3>${esc(p.etiqueta)}</h3><p>${p.precio == null ? 'Consultar precio' : money(p.precio)}</p><div class="quantity"><button data-set="${p.key}" data-to="${q - 1}" aria-label="Reducir cantidad">${icon('minus', 13)}</button><span>${q}</span><button data-set="${p.key}" data-to="${q + 1}" aria-label="Aumentar cantidad">${icon('plus', 13)}</button></div></div><button data-set="${p.key}" data-to="0" aria-label="Quitar ${esc(p.nombre)}">${icon('trash', 17)}</button></div>`).join('')}</div>
 <div class="cart-summary"><div><span>${pending ? 'Subtotal con precio' : 'Subtotal'}</span><strong>${money(sum)}</strong></div><p>${pending ? `${pending} unidad${pending > 1 ? 'es' : ''} a cotizar. ` : ''}Envío a cargo del comprador. Precios y disponibilidad a confirmar.</p><a href="/checkout/" class="button full">Finalizar compra ${icon('arrowRight', 18)}</a><a href="#" class="text-link" data-close>Seguir comprando</a></div>`;
   }
 
@@ -84,7 +91,7 @@
     else if (t.matches('[data-open-menu]')) openSheet('menu');
     else if (t.matches('[data-close]')) { e.preventDefault(); closeSheets(); }
     else if (t.matches('[data-add]')) { e.preventDefault(); add(t.dataset.add); openSheet('cart'); }
-    else if (t.matches('[data-add-detail]')) { add(t.dataset.addDetail, detailQty); openSheet('cart'); }
+    else if (t.matches('[data-add-detail]')) { add(t.dataset.addDetail, detailQty, t.dataset.v == null ? null : +t.dataset.v); openSheet('cart'); }
     else if (t.matches('[data-set]')) setQty(t.dataset.set, +t.dataset.to);
   });
   overlay?.addEventListener('click', closeSheets);
@@ -120,14 +127,28 @@
 
   // ---------- Ficha de producto ----------
   let detailQty = 1;
+  const variantBtns = $$('[data-variant]');
+  const updateWa = () => {
+    const link = $('.detail-buy a.button'); if (!link) return;
+    const sel = $('[data-variant].selected');
+    const name = $('.detail-info h1')?.textContent || '';
+    const u = new URL(link.href);
+    let base = u.searchParams.get('text').replace(/ Me interesa \d+ unidad(es)?\.$/, '');
+    if (sel) { const pr = sel.dataset.precio; base = `¡Hola, BATTI! Quiero consultar por ${name} (${sel.dataset.medida}). ${pr ? `Precio del catálogo: ${money(+pr)}.` : '¿Me pasan el precio?'}`; }
+    link.href = wa(`${base} Me interesa ${detailQty} unidad${detailQty > 1 ? 'es' : ''}.`);
+  };
+  variantBtns.forEach(b => b.addEventListener('click', () => {
+    variantBtns.forEach(x => { x.classList.toggle('selected', x === b); x.setAttribute('aria-checked', x === b ? 'true' : 'false'); });
+    const pr = b.dataset.precio;
+    $('[data-detail-price]').textContent = pr ? money(+pr) : 'Consultar precio';
+    const m = $('[data-detail-medida]'); if (m) m.textContent = [b.dataset.medida, b.dataset.ficha].filter(Boolean).join(' · ');
+    const addBtn = $('[data-add-detail]'); if (addBtn) addBtn.dataset.v = b.dataset.variant;
+    updateWa();
+  }));
   $$('[data-qty]').forEach(b => b.addEventListener('click', () => {
     detailQty = Math.max(1, Math.min(99, detailQty + +b.dataset.qty));
     $('[data-qty-value]').textContent = detailQty;
-    const link = $('.detail-buy a.button');
-    if (link) {
-      const u = new URL(link.href); const base = u.searchParams.get('text').replace(/ Me interesa \d+ unidad(es)?\.$/, '');
-      u.searchParams.set('text', `${base} Me interesa ${detailQty} unidad${detailQty > 1 ? 'es' : ''}.`); link.href = u.toString();
-    }
+    updateWa();
   }));
 
   // ---------- Catálogo ----------
