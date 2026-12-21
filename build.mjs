@@ -65,6 +65,7 @@ function layout({ title, description, path, body, image, noindex = false, jsonld
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description)}">
+<meta name="google-site-verification" content="sFH2h1j_1iLXpB4mG-e6WKwO1RGxdj6tSjUmmQGEorc">
 ${noindex ? '<meta name="robots" content="noindex,follow">' : ''}
 <link rel="canonical" href="${esc(url)}">
 <meta property="og:type" content="website">
