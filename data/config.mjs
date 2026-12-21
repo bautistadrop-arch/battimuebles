@@ -16,8 +16,6 @@ export const categoryOrder = ['Mesas', 'Sillas y banquetas', 'Bahiuts y cómodas
 
 // Mensajes de la barra animada de arriba: [ícono, texto, link]
 export const promoBar = [
-  ['card', 'Cuotas sin interés con tarjeta', '/envios-y-pagos/'],
-  ['truck', 'Envío gratis · consultá condiciones', '/envios-y-pagos/'],
   ['hammer', 'Fabricación propia en Luján', '/quienes-somos/'],
   ['truck', 'Envíos a todo el país', '/envios-y-pagos/'],
   ['ruler', 'Hacemos tu mueble a medida', '/muebles-a-medida/'],
