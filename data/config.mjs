@@ -8,6 +8,8 @@ export const site = {
   instagramLabel: '@battimuebles',
   address: 'Colectora Oeste Km 67',
   city: 'Luján, Buenos Aires',
+  // Lo que se busca en Google Maps para el mapa y el botón "Cómo llegar"
+  mapQuery: 'Estilo Campo Lujan Muebles A Medida, Luján',
 };
 
 export const categoryOrder = ['Mesas', 'Sillas y banquetas', 'Bahiuts y cómodas', 'Racks para TV', 'Muebles de cocina', 'Alacenas y bajo mesadas', 'Islas de cocina', 'Roperos y vestidores', 'Dormitorio', 'Muebles de decoración', 'Yute y mimbre'];

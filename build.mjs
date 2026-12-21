@@ -174,7 +174,7 @@ ${related.length ? `<section class="section container"><span class="eyebrow">COM
 
 // ---------- Contacto ----------
 {
-  const q = encodeURIComponent(`${site.address}, ${site.city}, Argentina`);
+  const q = encodeURIComponent(site.mapQuery);
   const body = `${pageHeading('HABLEMOS DE TU PRÓXIMO MUEBLE', 'Estamos para ayudarte', 'Escribinos, seguinos o vení a descubrir nuestros diseños al local.')}<section class="container contact-layout"><div>
 <a class="contact-card" href="${esc(whatsapp())}" target="_blank" rel="noopener noreferrer">${icon('message', 28)}<div><span class="eyebrow">WHATSAPP</span><h3>${site.whatsappLabel}</h3><p>Consultanos por productos y trabajos a medida.</p><span class="text-link">Escribinos ${icon('arrowUpRight', 17)}</span></div></a>
 <a class="contact-card" href="${site.instagram}" target="_blank" rel="noopener noreferrer">${icon('instagram', 28)}<div><span class="eyebrow">INSTAGRAM</span><h3>${site.instagramLabel}</h3><p>Inspiración, diseños y novedades de BATTI.</p><span class="text-link">Seguinos ${icon('arrowUpRight', 17)}</span></div></a>
